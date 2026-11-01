@@ -1,0 +1,40 @@
+{
+  "productionViews": [
+    {
+      "path": "/daftar/verifikasi",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "path": "/aktifkan-akun",
+      "width": 1440,
+      "status": 200
+    },
+    {
+      "path": "/daftar/verifikasi",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "path": "/aktifkan-akun",
+      "width": 390,
+      "status": 200
+    },
+    {
+      "path": "/daftar/verifikasi",
+      "width": 320,
+      "status": 200
+    },
+    {
+      "path": "/aktifkan-akun",
+      "width": 320,
+      "status": 200
+    }
+  ],
+  "fragment": "initial and subsequent links fill code and remove fragment; no automatic submission",
+  "browserErrors": [],
+  "modelTests": "PASS pending access, Gmail/SMTP capture, expiry, resend, failures, rollback, suspension, binding and purpose separation",
+  "httpTests": "PASS email signup → pending → activation from another browser → login; Google registration stays active without email activation",
+  "concurrentConfirmation": "one winner, one rejection, one member notification event",
+  "mailTesting": "isolated QA capture; no live verification email sent by tests"
+}

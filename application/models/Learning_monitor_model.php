@@ -44,12 +44,12 @@ class Learning_monitor_model extends CI_Model
 			IF(p.status='known','completed','running'), NULL, NULL, NULL, NULL, NULL, p.updated_at, p.pack_id
 			FROM st_arena_card_progress p JOIN st_arena_packs d ON d.id=p.pack_id AND d.content_version=p.content_version
 			UNION ALL
-			SELECT 'english_lesson', r.id, r.learner_user_id, NULL, 'Kelas Bahasa Inggris · Stage 1', r.title_snapshot,
+			SELECT 'english_lesson', r.id, r.learner_user_id, NULL, 'Latihan tambahan Inggris · Stage 1', r.title_snapshot,
 			r.status,NULL,NULL,NULL,r.started_at,r.finished_at,r.updated_at,r.pack_id
 			FROM st_arena_runs r JOIN (SELECT learner_user_id,pack_id,content_version,COALESCE(MAX(IF(status='completed',id,NULL)),MAX(id)) id FROM st_arena_runs WHERE game_type='english' AND JSON_UNQUOTE(JSON_EXTRACT(snapshot_json,'$.kind'))='lesson' GROUP BY learner_user_id,pack_id,content_version) latest ON latest.id=r.id
 			JOIN st_arena_packs p ON p.id=r.pack_id AND p.content_version=r.content_version
 			UNION ALL
-			SELECT 'english_test',r.id,r.learner_user_id,NULL,'Kelas Bahasa Inggris · Stage 1',r.title_snapshot,r.status,
+			SELECT 'english_test',r.id,r.learner_user_id,NULL,'Latihan tambahan Inggris · Stage 1',r.title_snapshot,r.status,
 			IF(r.status='completed',ROUND(r.correct_count*100/r.question_count),NULL),IF(r.status='completed',r.correct_count,NULL),r.question_count,
 			r.started_at,r.finished_at,r.updated_at,r.pack_id FROM st_arena_runs r WHERE r.game_type='english' AND JSON_UNQUOTE(JSON_EXTRACT(r.snapshot_json,'$.kind'))<>'lesson'
 			UNION ALL

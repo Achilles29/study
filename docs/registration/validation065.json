@@ -1,0 +1,16 @@
+{
+  "email": "non-Google signup pending, email activation from another browser, then password login PASS",
+  "types": "adult and parent PASS (model/UI)",
+  "google": "signed synthetic OIDC callback, PKCE, completion, verified email and linked identity PASS",
+  "activationFailure": "pending, honest notice, resend works; unknown address has generic response",
+  "csrf": "invalid token rejected",
+  "malformedInput": "400 without PHP warning",
+  "consent": "required",
+  "viewports": [
+    1440,
+    390,
+    320
+  ],
+  "horizontalOverflow": false,
+  "browserErrors": []
+}

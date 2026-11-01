@@ -4,13 +4,14 @@
 		<p class="eyebrow"><i class="bi bi-pencil-square me-2" aria-hidden="true"></i>Belajar bertahap, pahami alasannya</p>
 		<h1 class="display-6 fw-bold"><?php echo html_escape($page_title); ?></h1>
 		<p class="lead text-secondary"><?php echo html_escape($intro); ?></p>
-		<p class="mb-0">Contoh dan pembahasan dapat dibaca tanpa login. Untuk mengerjakan latihan kursus dan menyimpan hasil, <a href="<?php echo site_url('masuk'); ?>">masuk</a> atau <a href="<?php echo site_url('daftar'); ?>">buat akun</a>. Ini latihan kursus, bukan bank Latihan Mandiri atau Simulasi Ujian.</p>
+		<p class="mb-0">Contoh dan pembahasan dapat dibaca tanpa login. Untuk mengerjakan latihan kursus dan menyimpan hasil, <a href="<?php echo site_url('masuk'); ?>">masuk</a> atau <a href="<?php echo site_url('daftar'); ?>">buat akun</a>. <a href="<?php echo site_url('coba-latihan'); ?>">Coba juga Latihan Mandiri tanpa akun</a> (tiga sesi per IP).</p>
 	</div>
 	<?php if($grade===NULL): ?>
-		<h2 class="h3 mb-3">Pilih kelas SD</h2><div class="row g-3">
+		<h2 class="h3 mb-3">Pilih kelas SD, SMP, atau SMA/SMK</h2><div class="row g-3">
 		<?php foreach(array_unique(array_column($courses,'grade')) as $number): ?>
-			<div class="col-md-6 col-lg-4"><article class="feature-card h-100"><h3 class="h4">Kelas <?php echo (int)$number; ?> SD</h3><p><?php echo html_escape($this->Public_learning_model->grade_intro($number)); ?></p><a class="btn btn-primary" href="<?php echo site_url('latihan-soal/kelas-'.$number); ?>">Lihat latihan kelas <?php echo (int)$number; ?></a></article></div>
+			<div class="col-md-6 col-lg-4"><article class="feature-card h-100"><h3 class="h4"><?php echo html_escape($this->Public_learning_model->grade_label($number)); ?></h3><p><?php echo html_escape($this->Public_learning_model->grade_intro($number)); ?></p><a class="btn btn-primary" href="<?php echo site_url('latihan-soal/kelas-'.$number); ?>">Lihat latihan kelas <?php echo (int)$number; ?></a></article></div>
 		<?php endforeach; ?></div>
+	<div class="feature-card my-4"><h3 class="h4">Belajar untuk umum</h3><p>Perluas keterampilan dengan English Hack dan materi sesuai kebutuhanmu.</p><a href="<?php echo site_url('latihan-soal/umum'); ?>">Jelajahi belajar untuk umum →</a></div>
 	<?php elseif($subject===NULL): ?>
 		<h2 class="h3 mb-3">Mata pelajaran kelas <?php echo (int)$grade; ?></h2><div class="row g-3">
 		<?php foreach(array_unique(array_column($courses,'subject')) as $key): ?>

@@ -1,0 +1,31 @@
+{
+  "date": "2026-10-31",
+  "production_catalog_read_only": {
+    "mapped": 39,
+    "legacy_selected": 24,
+    "quests": 15,
+    "enabled": 39
+  },
+  "model_test": "scripts/test-english-companions.php",
+  "model_results": {
+    "catalog_links": true,
+    "all_quest_and_vocabulary_links": true,
+    "legacy_chapter_return_links": true,
+    "disabled_pack_and_draft_level_respected": true,
+    "ordered_quest_gate": true,
+    "real_quest_completion_and_replay": true,
+    "real_legacy_completion": true,
+    "course_progress_and_mastery_unchanged": true,
+    "other_learner_unchanged": true,
+    "synthetic_users_cleaned": true
+  },
+  "production_mutations": "Application code and editorial links only; no schema or historical progress migration.",
+  "view_artifacts": [
+    "companions-1440.png",
+    "companions-390.png",
+    "quest-1440.png",
+    "quest-390.png",
+    "progress-1440.png",
+    "progress-390.png"
+  ]
+}

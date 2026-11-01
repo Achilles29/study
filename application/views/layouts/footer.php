@@ -21,7 +21,9 @@
 <?php if ( ! empty($load_lesson_progress_script) && $current_user): $lesson_js_path = FCPATH.'assets/js/lesson-progress.js'; $lesson_js_version = is_file($lesson_js_path) ? (string) filemtime($lesson_js_path) : '1'; ?><script src="<?php echo base_url('assets/js/lesson-progress.js?v='.rawurlencode($lesson_js_version)); ?>" defer></script><?php endif; ?>
 <?php if ( ! empty($load_unsaved_form_script)): $unsaved_js_path = FCPATH.'assets/js/unsaved-form.js'; ?><script src="<?php echo base_url('assets/js/unsaved-form.js?v='.rawurlencode((string) filemtime($unsaved_js_path))); ?>" defer></script><?php endif; ?>
 <?php if (!empty($load_practice_sheet_script)): ?><script src="<?php echo base_url('assets/js/practice-sheet.js?v='.filemtime(FCPATH.'assets/js/practice-sheet.js')); ?>" defer></script><?php endif; ?>
+<?php if (!empty($load_drill_filters_script)): $drill_filters_path = FCPATH.'assets/js/drill-filters.js'; ?><script src="<?php echo base_url('assets/js/drill-filters.js?v='.rawurlencode((string) filemtime($drill_filters_path))); ?>" defer></script><?php endif; ?>
 <?php if (!empty($load_parent_practice_live_script)): ?><script src="<?php echo base_url('assets/js/parent-practice-live.js?v='.filemtime(FCPATH.'assets/js/parent-practice-live.js')); ?>" defer></script><?php endif; ?>
 <?php if (!empty($load_traffic_live_script)): ?><script src="<?php echo base_url('assets/js/traffic-live.js?v='.filemtime(FCPATH.'assets/js/traffic-live.js')); ?>" defer></script><?php endif; ?>
+<?php if(strpos($navigation_view,'auth/')===0): ?><script src="<?php echo base_url('assets/js/brand-characters.js?v='.filemtime(FCPATH.'assets/js/brand-characters.js')); ?>" defer></script><?php endif; ?>
 </body>
 </html>

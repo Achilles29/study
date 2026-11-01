@@ -23,6 +23,11 @@ class Arena extends MY_Controller
 		if ( ! is_string($value) || ! preg_match('/\A[1-9][0-9]{0,17}\z/', $value)) { show_404(); exit; }
 		return $value;
 	}
+	private function companion_model()
+	{
+		$this->load->model('English_companion_model');
+		return $this->English_companion_model;
+	}
 
 	private function start_token($slug, $nonce)
 	{
@@ -48,13 +53,19 @@ class Arena extends MY_Controller
 		$kelas = study_grade_filter();
 		if ($type === 'quest')
 		{
-			$this->render_page('arena/quest', array('page_title' => 'English Quest', 'kelas' => $kelas, 'packs' => study_grade_arena($this->arena->quest_catalog($this->current_user['id']), $kelas), 'settings' => $this->arena->quest_settings(), 'arena_settings' => $this->arena->settings(), 'running' => $this->arena->running($this->current_user['id']))); return;
+			$companions=$this->companion_model();
+			$level=$this->get_scalar_query_param('level',16);$topic=$this->get_scalar_query_param('topik',24);
+			if(($level!==''&&!$this->english_course_content->level($level))||($topic!==''&&!isset($this->english_companions->topics[$topic]))){show_error('Filter cerita tidak valid.',400);return;}
+			$packs=study_grade_arena($this->arena->quest_catalog($this->current_user['id']),$kelas);
+			foreach($packs as $i=>&$p){$p['episode']=$i+1;$p['related']=$companions->related($p['slug']);}unset($p);
+			$all_packs=$packs;$packs=array_values(array_filter($packs,static function($p)use($level,$topic){return ($level===''||($p['related']['level']??'')===$level)&&($topic===''||($p['related']['topic']??'')===$topic);}));
+			$this->render_page('arena/quest', array('page_title' => 'English Quest', 'kelas' => $kelas, 'packs'=>$packs,'all_packs'=>$all_packs,'filter_level'=>$level,'filter_topic'=>$topic,'topics'=>$this->english_companions->topics,'course_levels'=>$this->english_course_content->levels, 'settings' => $this->arena->quest_settings(), 'arena_settings' => $this->arena->settings(), 'running' => $this->arena->running($this->current_user['id']))); return;
 		}
 		if ($type === 'english')
 		{
 			if ($this->get_scalar_query_param('versi', 8) !== 'lama') { redirect('belajar/kelas-inggris', 'location', 303); return; }
 			$packs = study_grade_arena($this->arena->english_catalog($this->current_user['id']), $kelas); $settings = $this->arena->english_settings(); $arena_settings = $this->arena->settings();
-			$this->render_page('arena/english', compact('packs', 'settings', 'arena_settings', 'kelas') + array('page_title' => 'Kelas Bahasa Inggris', 'running' => $this->arena->running($this->current_user['id']))); return;
+			$this->render_page('arena/english', compact('packs', 'settings', 'arena_settings', 'kelas') + array('page_title' => 'Latihan tambahan Inggris · Arsip Stage 1', 'running' => $this->arena->running($this->current_user['id']))); return;
 		}
 		$stage = $this->input->get('jenjang', FALSE) ?? '';
 		if ( ! is_string($stage) || ! in_array($stage, array('', 'early_childhood', 'primary', 'secondary'), TRUE)) { show_error('Pilih jenjang yang tersedia.', 400); return; }
@@ -96,7 +107,7 @@ class Arena extends MY_Controller
 			$error = $this->error_message($result);
 			if(!empty($result['credit_locked'])){$error='Akses level ini belum dibuka. Minta orang tua atau gunakan kredit melalui tombol akses di bawah.';}
 		}
-		$this->render_page('arena/choose', compact('pack', 'settings', 'error', 'unlocked','credit_access') + array('page_title' => $pack['title'], 'start_token' => $this->start_token($slug, bin2hex(random_bytes(16)))));
+		$this->render_page('arena/choose', compact('pack', 'settings', 'error', 'unlocked','credit_access') + array('related'=>in_array($pack['game_type'],array('english','quest','flashcard'),TRUE)?$this->companion_model()->related($slug):NULL,'page_title' => $pack['title'], 'start_token' => $this->start_token($slug, bin2hex(random_bytes(16)))));
 	}
 
 	public function run($id = '')
@@ -111,7 +122,7 @@ class Arena extends MY_Controller
 		}
 		$run = $this->arena_engine->present($this->arena->owned($id, $this->current_user['id']));
 		$view = array('english' => 'arena/english_run', 'quest' => 'arena/quest_run')[$run['game_type']] ?? 'arena/run';
-		$this->render_page($view, compact('run', 'error') + array('page_title' => $run['title_snapshot']));
+		$this->render_page($view, compact('run', 'error') + array('related'=>in_array($run['game_type'],array('english','quest','flashcard'),TRUE)?$this->companion_model()->for_pack($run['pack_id']):NULL,'page_title' => $run['title_snapshot']));
 	}
 
 	public function history()

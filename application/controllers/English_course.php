@@ -4,7 +4,7 @@ class English_course extends MY_Controller
 {
  public function _remap($method,$params=array())
  {
-  $allowed=array('index','unit','start','run','history','submit','submission','audio','submission_audio','family','manage','review');
+  $allowed=array('index','unit','start','run','history','companions','submit','submission','audio','submission_audio','family','manage','review');
   if(!in_array($method,$allowed,TRUE)){show_404();return;}
   $this->require_login();$this->output->set_header('Cache-Control: private, no-store')->set_header('X-Robots-Tag: noindex, nofollow');
   $this->require_http_methods(in_array($method,array('unit','run','submit','manage','review'),TRUE)?array('GET','HEAD','POST'):($method==='start'?array('POST'):array('GET','HEAD')));
@@ -19,6 +19,14 @@ class English_course extends MY_Controller
  private function enabled($level){if(!$this->course->available($level)){show_error('Level ini sedang dijeda atau belum diterbitkan. Riwayat belajar tetap tersimpan.',403);exit;}}
  private function fail($r){$this->output->set_status_header($r['code']);return array(400=>'Lengkapi jawaban/isian sesuai petunjuk.',403=>'Aksi tidak tersedia untuk akun atau level ini.',404=>'Data tidak ditemukan.',409=>'Data berubah, tugas serupa masih menunggu, atau syarat checkpoint belum terpenuhi. Muat ulang dan periksa kembali.',503=>'Penyimpanan belum dapat dipastikan. Muat ulang sebelum mencoba lagi.')[$r['code']]??'Permintaan tidak dapat diproses.';}
  private function page($view,$data=array()){$this->render_page($view,$data+array('page_title'=>'English Hack · Kelas Bahasa Inggris','content'=>$this->english_course_content->data));}
+ private function companions_model(){$this->load->model('English_companion_model');return $this->English_companion_model;}
+ public function companions()
+ {
+  $m=$this->companions_model();$level=$this->get_scalar_query_param('level',16);$kind=$this->get_scalar_query_param('jenis',12);$topic=$this->get_scalar_query_param('topik',24);
+  if(($level!==''&&!$this->english_course_content->level($level))||!in_array($kind,array('','english','quest'),TRUE)||($topic!==''&&!isset($this->english_companions->topics[$topic]))){show_error('Pilih filter latihan pendamping yang tersedia.',400);return;}
+  $packs=array_values(array_filter($m->catalog($this->user()),static function($p)use($level,$kind,$topic){return ($level===''||$p['level']===$level||in_array($level,array_column($p['unit_links'],'level_id'),TRUE))&&($kind===''||$p['kind']===$kind)&&($topic===''||$p['topic']===$topic);}));
+  $this->page('english_course/companions',array('packs'=>$packs,'filter_level'=>$level,'filter_kind'=>$kind,'filter_topic'=>$topic,'topics'=>$this->english_companions->topics));
+ }
  public function index()
  {
   $level=$this->get_scalar_query_param('level',16);if(!$this->english_course_content->level($level))$level='foundation';
@@ -27,8 +35,8 @@ class English_course extends MY_Controller
  public function unit($id='')
  {
   $unit=$this->english_course_content->unit($id);if(!$unit){show_404();return;}$this->enabled($unit['level_id']);$error='';
-  if($this->input->method(TRUE)==='POST'){$r=$this->course->studied($this->user(),$id);if($r['ok']){$this->session->set_flashdata('success','Materi ditandai sudah dipelajari. Lanjutkan dengan latihan dan tugas.');redirect('belajar/kelas-inggris/unit/'.$id,'location',303);return;}$error=$this->fail($r);}
-  $this->page('english_course/unit',array('unit'=>$unit,'level'=>$this->english_course_content->level($unit['level_id']),'progress'=>$this->course->progress($this->user())[$id]??NULL,'tokens'=>array('practice'=>$this->token('start:practice:'.$id),'review'=>$this->token('start:review:'.$id)),'portfolio'=>$this->course->portfolio($this->user(),$id),'error'=>$error));
+  if($this->input->method(TRUE)==='POST'){$r=$this->course->studied($this->user(),$id);if($r['ok']){$this->session->set_flashdata('success','Materi ditandai sudah dipelajari. Lanjutkan dengan latihan dan tugas.');redirect('belajar/kelas-inggris/unit/'.$id.'#latihan','location',303);return;}$error=$this->fail($r);}
+  $this->page('english_course/unit',array('unit'=>$unit,'level'=>$this->english_course_content->level($unit['level_id']),'progress'=>$this->course->progress($this->user())[$id]??NULL,'tokens'=>array('practice'=>$this->token('start:practice:'.$id),'review'=>$this->token('start:review:'.$id)),'portfolio'=>$this->course->portfolio($this->user(),$id),'companions'=>$this->companions_model()->catalog($this->user(),$id),'error'=>$error));
  }
  public function start($kind='',$unit='')
  {
@@ -46,7 +54,7 @@ class English_course extends MY_Controller
  private function portfolio_data($user){$total=$this->course->portfolio_count($user);$page=min($this->get_positive_query_int('karya'),max(1,(int)ceil($total/20)));return array('portfolio'=>$this->course->portfolio($user,NULL,$page),'portfolio_page'=>$page,'portfolio_total'=>$total);}
  public function history()
  {
-  $this->page('english_course/history',$this->course->history($this->user(),$this->get_positive_query_int('halaman'))+$this->portfolio_data($this->user())+array('child'=>NULL,'base'=>'belajar/kelas-inggris/riwayat','summary'=>$this->course->summary($this->user())));
+  $this->page('english_course/history',$this->course->history($this->user(),$this->get_positive_query_int('halaman'))+$this->portfolio_data($this->user())+array('child'=>NULL,'base'=>'belajar/kelas-inggris/riwayat','summary'=>$this->course->summary($this->user()),'companion_activity'=>$this->companions_model()->activity($this->user())));
  }
  private function upload()
  {
@@ -78,7 +86,7 @@ class English_course extends MY_Controller
  public function family($id='')
  {
   $this->require_login(array('parent'));$this->load->model('Family_practice_model');$child=$this->Family_practice_model->child($this->user(),$this->id($id));if(!$child){show_404();return;}
-  $this->page('english_course/history',$this->course->history($child['id'],$this->get_positive_query_int('halaman'))+$this->portfolio_data($child['id'])+array('child'=>$child,'base'=>'keluarga/anak/'.$id.'/kelas-inggris','summary'=>$this->course->summary($child['id'])));
+  $this->page('english_course/history',$this->course->history($child['id'],$this->get_positive_query_int('halaman'))+$this->portfolio_data($child['id'])+array('child'=>$child,'base'=>'keluarga/anak/'.$id.'/kelas-inggris','summary'=>$this->course->summary($child['id']),'companion_activity'=>$this->companions_model()->activity($child['id'])));
  }
  private function stream($file,$mime)
  {

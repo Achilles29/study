@@ -1,5 +1,9 @@
-<aside class="auth-learning-panel" aria-label="Belajar bersama Project Pintar">
-<div><span class="auth-kicker"><i class="bi bi-stars me-2" aria-hidden="true"></i>Ruang untuk rasa ingin tahu</span><h2>Langkah kecil.<br>Penemuan besar.</h2><p>Belajar, bermain, dan tumbuh bersama dalam satu tempat.</p></div>
-<img class="auth-pijar-art" src="<?php echo base_url('assets/images/branding/pijar-flight.webp'); ?>" width="720" height="658" alt="Pijar, kunang-kunang teman belajar Project Pintar" fetchpriority="high">
-<div class="auth-learning-tags"><span><i class="bi bi-controller me-1" aria-hidden="true"></i>Permainan edukasi</span><span><i class="bi bi-people me-1" aria-hidden="true"></i>Belajar bersama keluarga</span></div>
-</aside>
+<?php
+$this->load->helper('branding');$friends=study_brand_characters();$scene=$auth_scene??'register';
+$stories=array(
+ 'register'=>array('label'=>'PETUALANGAN BARUMU','title'=>'Rasa ingin tahu.<br>Awal hal-hal hebat.','copy'=>'Bersama lima sahabat, temukan keseruan belajar dengan caramu sendiri.','character'=>'all'),
+ 'login'=>array('label'=>'SELAMAT DATANG KEMBALI','title'=>'Teman belajarmu<br>sudah menunggu.','copy'=>'Lanjutkan langkah kecilmu hari ini. Selalu ada hal baru untuk dipahami.','character'=>'rukun'),
+ 'complete'=>array('label'=>'TINGGAL SELANGKAH LAGI','title'=>'Ide besar dimulai<br>dari langkah kecil.','copy'=>'Lengkapi akunmu, lalu mulai jelajahi ruang untuk rasa ingin tahumu.','character'=>'cipta'),
+ 'forgot'=>array('label'=>'KITA CARI JALANNYA','title'=>'Lupa sandi?<br>Tenang, ada jalan.','copy'=>'Ambil jeda sebentar. Kita bantu agar kamu bisa kembali belajar.','character'=>'waskita'),
+ 'token'=>array('label'=>'SIAP MELANGKAH LAGI','title'=>'Satu langkah lagi.<br>Kamu pasti bisa.','copy'=>'Selesaikan konfirmasi akunmu, lalu lanjutkan perjalanan belajarmu.','character'=>'tegar')
+);$story=$stories[$scene]??$stories['register'];$this->load->view('components/brand_story',array('story'=>$story,'friends'=>$friends));

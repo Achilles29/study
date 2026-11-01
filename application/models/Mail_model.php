@@ -23,6 +23,16 @@ class Mail_model extends CI_Model
 		if ( ! $user || ($stamp !== NULL && ! hash_equals(study_credential_stamp($user), $stamp))) { return NULL; }
 		if ($admin && ! $this->rows("SELECT ur.user_id FROM st_user_roles ur JOIN st_roles r ON r.id=ur.role_id WHERE ur.user_id=? AND r.role_code='system_admin'", array($id))) { return NULL; } return $user;
 	}
+	private function pending_registration($id)
+	{
+		return $this->rows("SELECT u.* FROM st_users u WHERE u.id=? AND u.status='pending' AND u.email_verified_at IS NULL AND u.account_kind IN('adult','parent') AND EXISTS(SELECT 1 FROM st_audit_events a WHERE a.entity_id=u.id AND a.event_type='account.registration_pending') FOR UPDATE",array($id))[0] ?? NULL;
+	}
+	public function activation_request($email,$address)
+	{
+		if(!is_string($email)||strlen($email)>190||!filter_var($email,FILTER_VALIDATE_EMAIL))return;
+		$user=$this->rows("SELECT id FROM st_users WHERE email=? AND status='pending' AND email_verified_at IS NULL AND account_kind IN('adult','parent')",array(strtolower(trim($email))))[0]??NULL;
+		if($user)$this->request_message($user['id'],NULL,'activation',strtolower(trim($email)),$address);
+	}
 	private function audit($actor, $event, $details = array())
 	{
 		if ( ! $this->db->insert('st_audit_events', array('actor_user_id' => $actor, 'event_type' => 'mail.'.$event, 'entity_type' => 'user', 'entity_id' => $actor, 'details_json' => json_encode($details), 'created_at' => gmdate('Y-m-d H:i:s')))) { throw new RuntimeException('Mail audit unavailable.'); }
@@ -89,11 +99,12 @@ class Mail_model extends CI_Model
 	}
 	public function request_message($actor, $stamp, $purpose, $email, $address, $revision = NULL)
 	{
-		if ( ! in_array($purpose, array('verify', 'probe', 'reset'), TRUE) || ! is_string($email) || strlen($email) > 190 || ($purpose !== 'probe' && ! filter_var($email, FILTER_VALIDATE_EMAIL))) { return array('ok' => FALSE, 'code' => 400); }
+		if ( ! in_array($purpose, array('verify', 'probe', 'reset', 'activation'), TRUE) || ! is_string($email) || strlen($email) > 190 || ($purpose !== 'probe' && ! filter_var($email, FILTER_VALIDATE_EMAIL))) { return array('ok' => FALSE, 'code' => 400); }
 		$email = strtolower(trim($email)); $token = bin2hex(random_bytes(32)); $ip = $this->digest('mail-ip', $address);
 		$prepared = $this->study_transaction->run($this->db, function () use ($actor, $stamp, $purpose, $email, $token, $ip, $revision) {
-			$user = $actor ? $this->actor($actor, $stamp, $purpose === 'probe') : NULL;
+			$user = $actor ? ($purpose === 'activation' ? $this->pending_registration($actor) : $this->actor($actor, $stamp, $purpose === 'probe')) : NULL;
 			if ($purpose !== 'reset' && ! $user) { return array('ok' => FALSE, 'code' => 403); }
+			if ($purpose === 'activation' && $user['email'] !== $email) { return array('ok'=>FALSE,'code'=>400); }
 			$config = $this->rows('SELECT * FROM st_mail_config WHERE id=1 FOR UPDATE')[0];
 			if ( ! $config['credentials_cipher'] || ($purpose !== 'probe' && ! $config['enabled'])) { return array('ok' => FALSE, 'code' => 403); }
 			if ($purpose === 'probe' && (string) $config['revision'] !== $revision) { return array('ok' => FALSE, 'code' => 409); }
@@ -107,9 +118,9 @@ class Mail_model extends CI_Model
 			if ($purpose === 'verify' && $this->rows('SELECT id FROM st_users WHERE email=? AND id<>?', array($email, $actor))) { return array('ok' => FALSE, 'code' => 400); }
 			if ($purpose !== 'probe' && $eligible)
 			{
-				$type = $purpose === 'verify' ? 'email_verification' : 'password_reset';
-				if ( ! $this->db->where('user_id', $actor)->where('token_type', $type)->where('used_at', NULL)->update('st_account_tokens', array('used_at' => $now))) { throw new RuntimeException('Token revocation failed.'); }
-				if ( ! $this->db->insert('st_account_tokens', array('user_id' => $actor, 'token_type' => $type, 'token_hash' => hash('sha256', $token), 'expires_at' => gmdate('Y-m-d H:i:s', time() + ($purpose === 'verify' ? 1800 : 900)), 'created_at' => $now, 'email_snapshot' => $email, 'credential_stamp' => $this->binding($user), 'delivery_status' => 'pending'))) { throw new RuntimeException('Token not saved.'); } $token_id = $this->db->insert_id();
+				$type = $purpose === 'activation' ? 'account_activation' : ($purpose === 'verify' ? 'email_verification' : 'password_reset');
+				if ($purpose !== 'activation' && ! $this->db->where('user_id', $actor)->where('token_type', $type)->where('used_at', NULL)->update('st_account_tokens', array('used_at' => $now))) { throw new RuntimeException('Token revocation failed.'); }
+				if ( ! $this->db->insert('st_account_tokens', array('user_id' => $actor, 'token_type' => $type, 'token_hash' => hash('sha256', $token), 'expires_at' => gmdate('Y-m-d H:i:s', time() + ($purpose === 'reset' ? 900 : 1800)), 'created_at' => $now, 'email_snapshot' => $email, 'credential_stamp' => $this->binding($user), 'delivery_status' => 'pending'))) { throw new RuntimeException('Token not saved.'); } $token_id = $this->db->insert_id();
 			}
 			if ( ! $this->db->insert('st_mail_deliveries', array('user_id' => $actor ?: NULL, 'token_id' => $token_id, 'purpose' => $purpose, 'ip_hash' => $ip, 'status' => $eligible ? 'pending' : 'failed', 'created_at' => $now, 'updated_at' => $now))) { throw new RuntimeException('Send reservation failed.'); }
 			$id = $this->db->insert_id(); if ($actor) { $this->audit($actor, 'send_requested', array('purpose' => $purpose, 'delivery' => $id)); }
@@ -118,12 +129,33 @@ class Mail_model extends CI_Model
 		if ( ! $prepared['ok'] || ! $prepared['eligible']) { return $prepared['ok'] ? array('ok' => TRUE) : $prepared; }
 		$body = $purpose === 'probe' ? 'Uji pengiriman Project Pintar. Pesan ini bukan verifikasi akun. Jika pesan tiba di kotak masuk, kembali ke pengaturan untuk mengaktifkan email.' : 'Permintaan '.($purpose === 'verify' ? 'verifikasi email' : 'pemulihan kata sandi')." Project Pintar.\n\n".site_url($purpose === 'verify' ? 'akun/verifikasi' : 'pulihkan-sandi').'#token='.$token."\n\nKode sekali pakai (jika tautan tidak bekerja): ".$token."\n\nBerlaku ".($purpose === 'verify' ? '30' : '15').' menit. Jika tidak meminta, abaikan email ini. Jangan bagikan kode kepada siapa pun.';
 		$subject = 'Project Pintar - '.($purpose === 'probe' ? 'uji pengiriman' : ($purpose === 'verify' ? 'verifikasi email' : 'pemulihan kata sandi'));
+		if ($purpose === 'activation') {
+			$subject = 'Project Pintar - Aktifkan akun belajarmu';
+			$body = "Halo,
+
+Terima kasih sudah mendaftar di Project Pintar. Akunmu belum aktif. Konfirmasikan alamat email ini untuk mulai belajar:
+
+".site_url('aktifkan-akun').'#token='.$token."
+
+Buka tautan lalu pilih Aktifkan akun saya. Tautan berlaku 30 menit dan hanya dapat digunakan sekali.
+
+Jika tautan tidak terisi otomatis, salin kode ini pada halaman aktivasi:
+".$token."
+
+Setelah aktif, masuk memakai email dan kata sandi yang kamu buat saat mendaftar.
+
+Jika kamu tidak mendaftar, abaikan pesan ini dan jangan aktifkan akun. Jangan bagikan kode kepada siapa pun.
+
+Sampai bertemu di ruang belajar,
+Tim Project Pintar";
+		}
 		try { $sent = $prepared['provider'] === 'smtp' ? $this->domain_mail_transport->send($prepared, $prepared['password'], $prepared['recipient'], $subject, $body) : $this->gmail_transport->send($prepared['sender'], $prepared['password'], $prepared['recipient'], $subject, $body); } catch (Throwable $error) { $sent = FALSE; }
 		unset($prepared['password'], $body, $token);
 		$result = $this->study_transaction->run($this->db, function () use ($actor, $prepared, $purpose, $sent) {
 			if ($actor) { $this->rows('SELECT id FROM st_users WHERE id=? FOR UPDATE', array($actor)); } $this->rows('SELECT id FROM st_mail_config WHERE id=1 FOR UPDATE'); $status = $sent ? 'sent' : 'failed';
 			if ( ! $this->db->where('id', $prepared['id'])->update('st_mail_deliveries', array('status' => $status, 'updated_at' => gmdate('Y-m-d H:i:s')))) { throw new RuntimeException('Send result unavailable.'); }
 			if ($prepared['token_id'] && ! $this->db->where('id', $prepared['token_id'])->update('st_account_tokens', array('delivery_status' => $status))) { throw new RuntimeException('Token result unavailable.'); }
+			if ($purpose === 'activation' && $sent && $prepared['token_id']) { if(!$this->db->where('user_id',$actor)->where('token_type','account_activation')->where('id <',$prepared['token_id'])->where('used_at',NULL)->update('st_account_tokens',array('used_at'=>gmdate('Y-m-d H:i:s'))))throw new RuntimeException('Older activation tokens not revoked.'); }
 			if ($purpose === 'probe' && ! $this->db->where('id', 1)->where('revision', $prepared['config_revision'])->update('st_mail_config', array('probe_status' => $status, 'probe_at' => gmdate('Y-m-d H:i:s')))) { throw new RuntimeException('Probe result unavailable.'); }
 			if ($purpose === 'probe' && $this->db->affected_rows() === 1 && ! $this->db->where('provider', $prepared['provider'])->update('st_mail_profiles', array('probe_status' => $status, 'probe_at' => gmdate('Y-m-d H:i:s')))) { throw new RuntimeException('Profile probe unavailable.'); }
 			if ($actor) { $this->audit($actor, 'send_finished', array('purpose' => $purpose, 'delivery' => $prepared['id'], 'status' => $status)); } return array('ok' => TRUE, 'sent' => $sent);
@@ -138,18 +170,27 @@ class Mail_model extends CI_Model
 	}
 	public function consume($actor, $stamp, $token, $purpose, $password = NULL)
 	{
-		if ( ! is_string($token) || ! preg_match('/\A[a-f0-9]{64}\z/', $token) || ! in_array($purpose, array('verify', 'reset'), TRUE) || ($purpose === 'reset' && ! study_valid_password($password, 12))) { return array('ok' => FALSE, 'code' => 400); }
+		if ( ! is_string($token) || ! preg_match('/\A[a-f0-9]{64}\z/', $token) || ! in_array($purpose, array('verify', 'reset', 'activation'), TRUE) || ($purpose === 'reset' && ! study_valid_password($password, 12))) { return array('ok' => FALSE, 'code' => 400); }
 		$hash = hash('sha256', $token); $found = $this->rows('SELECT user_id FROM st_account_tokens WHERE token_hash=?', array($hash))[0] ?? NULL; if ( ! $found || ($purpose === 'verify' && (string) $found['user_id'] !== (string) $actor)) { return array('ok' => FALSE, 'code' => 400); }
 		return $this->study_transaction->run($this->db, function () use ($actor, $stamp, $hash, $purpose, $password, $found) {
-			$user = $this->actor($found['user_id'], $purpose === 'verify' ? $stamp : NULL); if ( ! $user) { return array('ok' => FALSE, 'code' => 400); }
+			$user = $purpose === 'activation' ? $this->pending_registration($found['user_id']) : $this->actor($found['user_id'], $purpose === 'verify' ? $stamp : NULL); if ( ! $user) { return array('ok' => FALSE, 'code' => 400); }
 			$row = $this->rows('SELECT * FROM st_account_tokens WHERE token_hash=? FOR UPDATE', array($hash))[0];
-			if ($row['token_type'] !== ($purpose === 'verify' ? 'email_verification' : 'password_reset') || $row['used_at'] || $row['delivery_status'] !== 'sent' || strtotime($row['expires_at'].' UTC') <= time() || ! is_string($row['credential_stamp']) || ! hash_equals($this->binding($user), $row['credential_stamp'])) { return array('ok' => FALSE, 'code' => 400); }
+			if ($row['token_type'] !== ($purpose === 'activation' ? 'account_activation' : ($purpose === 'verify' ? 'email_verification' : 'password_reset')) || $row['used_at'] || $row['delivery_status'] !== 'sent' || strtotime($row['expires_at'].' UTC') <= time() || ! is_string($row['credential_stamp']) || ! hash_equals($this->binding($user), $row['credential_stamp'])) { return array('ok' => FALSE, 'code' => 400); }
+			if ($purpose === 'activation' && $row['email_snapshot'] !== $user['email']) { return array('ok'=>FALSE,'code'=>400); }
 			if ($purpose === 'verify' && $this->rows('SELECT id FROM st_users WHERE email=? AND id<>?', array($row['email_snapshot'], $user['id']))) { return array('ok' => FALSE, 'code' => 400); }
 			$now = gmdate('Y-m-d H:i:s'); $update = array('updated_at' => $now);
-			if ($purpose === 'verify') { $update['email'] = $row['email_snapshot']; $update['email_verified_at'] = $now; }
+			if ($purpose === 'activation') { $update['status']='active';$update['email_verified_at']=$now;$update['auth_version']=(int)$user['auth_version']+1; }
+			elseif ($purpose === 'verify') { $update['email'] = $row['email_snapshot']; $update['email_verified_at'] = $now; }
 			else { if ( ! $user['email_verified_at'] || ! study_valid_password($password, study_password_minimum($this->Account_model->find_active_user($user['id'])))) { return array('ok' => FALSE, 'code' => 400); } $update['password_hash'] = password_hash($password, PASSWORD_DEFAULT); }
 			if ( ! $this->db->where('id', $user['id'])->update('st_users', $update) || ! $this->db->where('user_id', $user['id'])->where('used_at', NULL)->update('st_account_tokens', array('used_at' => $now))) { throw new RuntimeException('Account confirmation failed.'); }
-			$this->audit($user['id'], $purpose === 'verify' ? 'email_verified' : 'password_reset', array('sessions_revoked' => $purpose === 'reset')); return array('ok' => TRUE);
+			if ($purpose === 'activation') {
+				if(!$this->rows("SELECT id FROM st_audit_events WHERE entity_id=? AND event_type='account.registered'",array($user['id']))) {
+					$pending=$this->rows("SELECT details_json FROM st_audit_events WHERE entity_id=? AND event_type='account.registration_pending' ORDER BY id DESC LIMIT 1",array($user['id']))[0];
+					$details=json_decode($pending['details_json'],TRUE);$details['contact_verified_by']='email_activation';
+					if(!$this->db->insert('st_audit_events',array('actor_user_id'=>$user['id'],'event_type'=>'account.registered','entity_type'=>'user','entity_id'=>$user['id'],'details_json'=>json_encode($details,JSON_THROW_ON_ERROR),'created_at'=>$now)))throw new RuntimeException('Activation audit unavailable.');
+				}
+				$this->audit($user['id'],'account_activated',array('sessions_revoked'=>TRUE));
+			}else $this->audit($user['id'], $purpose === 'verify' ? 'email_verified' : 'password_reset', array('sessions_revoked' => $purpose === 'reset')); return array('ok' => TRUE);
 		});
 	}
 }

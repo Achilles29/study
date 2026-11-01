@@ -216,6 +216,23 @@ class Practice extends MY_Controller
 		));
 	}
 
+	public function report($attempt_id = 0)
+	{
+		$this->require_http_methods(array('POST'));
+		$attempt=$this->Practice_model->find_attempt($attempt_id,$this->current_user['id']);
+		if(!$attempt || $attempt['status']!=='graded' || !$this->Practice_model->can_read_attempt($attempt,$this->current_user['id'])){show_404();return;}
+		$question_id=$this->input->post('question_id',FALSE);$questions=$this->Practice_model->display_questions($attempt);$question=NULL;$number=0;
+		foreach($questions as $i=>$q)if((string)$q['id']===(string)$question_id){$question=$q;$number=$i+1;break;}
+		if(!$question){show_error('Soal laporan tidak cocok dengan latihan ini.',400);return;}
+		$this->load->model('Question_report_model');
+		$selected=NULL;foreach($question['options'] as $option)if((int)$option['id']===(int)$question['selected_option_id'])$selected=$option['option_text'];
+		$context=array('options'=>array_map(static function($option){return array('text'=>$option['option_text'],'correct'=>(bool)$option['is_correct']);},$question['options']),'selected_answer'=>$selected,'explanation'=>$question['explanation']??'','image'=>$this->Practice_model->snapshot_image($attempt,$question['id']));
+		$result=$this->Question_report_model->create(array('attempt_type'=>'practice','attempt_id'=>$attempt['id'],'question_id'=>$question['id'],'question_number'=>$number,'question_title'=>$attempt['title'],'question_prompt'=>$question['prompt'],'question_context'=>$context,'category'=>$this->input->post('category',FALSE),'description'=>$this->input->post('description',FALSE)??'','reporter_user_id'=>$this->current_user['id'],'reporter_key'=>'user:'.$this->current_user['id']));
+		if(!$result['ok']){$this->session->set_flashdata('warning',($result['reason']??'')==='duplicate'?'Laporan untuk soal ini sudah pernah dikirim dari latihan ini.':'Laporan belum dapat dikirim. Periksa isian lalu coba kembali.');}
+		else{$this->session->set_flashdata('success','Terima kasih. Laporan soal sudah dikirim kepada pengelola.');}
+		redirect('latihan/percobaan/'.$attempt_id.'/pembahasan#sheet-q-'.$number,'location',303);
+	}
+
 	private function sheet_response($attempt, $result = array('ok'=>TRUE))
 	{
 		if (!$attempt) { show_404(); return; }

@@ -23,6 +23,7 @@ function study_admin_menu($roles, $view, $section = '')
 		array('Aktivitas belajar', 'Poin & penukaran', 'kelola/poin', 'bi-award', $owner, 'points'),
 		array('Komunitas', 'Kotak bantuan', 'kelola/bantuan', 'bi-chat-left-text', $owner, 'help'),
 		array('Komunitas', 'Moderasi ulasan', 'kelola/ulasan', 'bi-star', $owner, 'reviews'),
+		array('Komunitas', 'Laporan soal', 'kelola/laporan-soal', 'bi-flag', $owner, 'notifications'),
 		array('Paket & pembayaran', 'Paket, kredit & voucher', 'kelola/paket', 'bi-wallet2', $owner, 'commerce'),
 		array('Paket & pembayaran', 'Pesanan & rekonsiliasi', 'kelola/pesanan', 'bi-receipt', $owner, 'orders'),
 		array('Paket & pembayaran', 'Donasi', 'kelola/donasi', 'bi-heart', $owner, 'donations'),
@@ -72,14 +73,14 @@ function study_seo_excerpt($text, $limit = 160)
 
 function study_page_seo($view, $data, $user)
 {
-	$index = ! $user && in_array($view, array('home/index', 'catalog/index', 'catalog/course', 'public_learning/index'), TRUE);
-	$description = 'Latihan soal online SD kelas 1–6 dengan pembahasan, materi gratis, dan flashcard. Belajar bersama Project Pintar.';
+	$index = ! $user && in_array($view, array('home/index', 'catalog/index', 'catalog/course', 'public_learning/index', 'public_learning/general'), TRUE);
+	$description = 'Belajar online untuk SD, SMP, SMA/SMK dan umum. Materi, latihan soal dengan pembahasan, simulasi ujian, dan English Hack.';
 	$canonical = site_url('/');
 	if ($view === 'home/index' && isset($data['site_settings']['seo_description'])) { $description = $data['site_settings']['seo_description']; }
 	if ($view === 'catalog/index')
 	{
 		$canonical = site_url('kursus');
-		$description = 'Pilih materi kursus SD, SMP, dan SMA di '.($data['site_settings']['brand_name'] ?? 'Project Pintar').'. Belajar bertahap menurut kelas, bab, dan mata pelajaran.';
+		$description = 'Pilih materi kursus SD, SMP, SMA/SMK dan pembelajaran umum di '.($data['site_settings']['brand_name'] ?? 'Project Pintar').'. Belajar bertahap menurut kelas, bab, dan mata pelajaran.';
 		if ( ! empty($data['has_filters'])) { $index = FALSE; }
 		if (($data['page'] ?? 1) > 1) { $canonical .= '?halaman='.(int) $data['page']; }
 	}
@@ -89,7 +90,7 @@ function study_page_seo($view, $data, $user)
 		$intro = ! empty($data['question_count']) ? 'Latihan soal online dan materi ' : 'Materi ';
 		$description = study_seo_excerpt($intro.$data['course']['title'].'. '.$data['course']['summary']);
 	}
-	elseif ($view === 'public_learning/index')
+	elseif (in_array($view,array('public_learning/index','public_learning/general'),TRUE))
 	{
 		$canonical=site_url($data['path']);
 		$description=study_seo_excerpt($data['page_title'].'. '.$data['intro']);
@@ -100,5 +101,5 @@ function study_page_seo($view, $data, $user)
 		$canonical=site_url('materi/'.$data['lesson']['slug']);
 		$description=study_seo_excerpt($data['page_title'].'. '.$data['lesson']['body_text']);
 	}
-	return array('index' => $index, 'description' => $description, 'canonical' => $canonical);
+	return array('index' => $index, 'description' => $description, 'canonical' => $canonical, 'keywords'=>'latihan soal online, belajar online, latihan soal SD, latihan soal SMP, latihan soal SMA, belajar umum, pembahasan soal, simulasi ujian, Bahasa Inggris, English Hack');
 }

@@ -12,6 +12,11 @@
 	<?php if ($seo['index']): ?>
 	<?php if($navigation_view==='home/index' && preg_match('/\A[A-Za-z0-9_-]{20,160}\z/',$site_settings['google_site_verification']??'')): ?><meta name="google-site-verification" content="<?php echo html_escape($site_settings['google_site_verification']); ?>"><?php endif; ?>
 	<meta name="description" content="<?php echo html_escape($seo['description']); ?>">
+	<meta name="keywords" content="<?php echo html_escape($seo['keywords']); ?>">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:title" content="<?php echo html_escape($page_title); ?>">
+	<meta name="twitter:description" content="<?php echo html_escape($seo['description']); ?>">
+	<meta name="twitter:image" content="<?php echo base_url('assets/images/branding/project-pintar-pijar-v2.png'); ?>">
 	<link rel="canonical" href="<?php echo html_escape($seo['canonical']); ?>">
 	<meta property="og:site_name" content="<?php echo html_escape($site_settings['brand_name']); ?>">
 	<meta property="og:title" content="<?php echo html_escape($page_title); ?> · <?php echo html_escape($site_settings['brand_name']); ?>">
@@ -22,7 +27,7 @@
 	<meta property="og:image:width" content="1254">
 	<meta property="og:image:height" content="1254">
 	<meta property="og:image:alt" content="Pijar, maskot Project Pintar">
-	<?php if ($navigation_view === 'home/index'): ?><script type="application/ld+json"><?php echo json_encode(array('@context' => 'https://schema.org', '@type' => 'WebSite', 'name' => $site_settings['brand_name'], 'url' => site_url('/')), JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_UNESCAPED_SLASHES); ?></script><?php endif; ?>
+	<?php if ($navigation_view === 'home/index'): ?><script type="application/ld+json"><?php echo json_encode(array('@context' => 'https://schema.org', '@type' => 'WebSite', 'name' => $site_settings['brand_name'], 'url' => site_url('/'), 'description'=>$seo['description'], 'inLanguage'=>'id', 'audience'=>array('@type'=>'EducationalAudience','educationalRole'=>'learner','audienceType'=>'Pelajar SD, SMP, SMA/SMK dan pembelajar umum')), JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_UNESCAPED_SLASHES); ?></script><?php endif; ?>
 	<?php if(!empty($breadcrumbs) && count($breadcrumbs)>1): $breadcrumb_items=array(); foreach($breadcrumbs as $i=>$crumb) { $breadcrumb_items[]=array('@type'=>'ListItem','position'=>$i+1,'name'=>$crumb['label'],'item'=>site_url($crumb['path'])); } ?>
 	<script type="application/ld+json"><?php echo json_encode(array('@context'=>'https://schema.org','@type'=>'BreadcrumbList','itemListElement'=>$breadcrumb_items),JSON_HEX_TAG|JSON_HEX_AMP|JSON_HEX_APOS|JSON_HEX_QUOT|JSON_UNESCAPED_SLASHES); ?></script>
 	<?php endif; ?>
@@ -34,6 +39,7 @@
 	<link rel="stylesheet" href="<?php echo base_url('assets/css/app.css?v='.rawurlencode($app_css_version)); ?>">
 	<?php if ($admin_theme || ! empty($load_report_styles)): ?><link rel="stylesheet" href="<?php echo base_url('assets/css/admin.css?v='.filemtime(FCPATH.'assets/css/admin.css')); ?>"><?php endif; ?>
 	<link rel="stylesheet" href="<?php echo base_url('assets/css/experience.css?v='.filemtime(FCPATH.'assets/css/experience.css')); ?>">
+<?php $brand_pages = strpos($navigation_view,'auth/')===0 || in_array($navigation_view,array('home/index','dashboard/index'),TRUE); if($brand_pages): ?><link rel="stylesheet" href="<?php echo base_url('assets/css/brand-auth.css?v='.filemtime(FCPATH.'assets/css/brand-auth.css')); ?>"><?php endif; ?>
 </head>
 <body class="<?php echo html_escape($theme_class); ?><?php echo $admin_theme ? ' admin-shell' : ''; ?>">
 <a class="skip-link" href="#konten-utama">Lewati ke isi utama</a>
@@ -55,7 +61,7 @@
 		<?php endif; ?>
 		<div class="navbar-collapse" id="navigasi-utama">
 			<div class="navbar-nav mx-auto gap-xl-2">
-				<?php if(!$current_user): ?><a class="nav-link" href="<?php echo site_url('latihan-soal'); ?>"<?php echo $navigation_view==='public_learning/index'?' aria-current="page"':''; ?>>Latihan soal SD</a><?php endif; ?>
+				<?php if(!$current_user): ?><a class="nav-link" href="<?php echo site_url('latihan-soal'); ?>"<?php echo $navigation_view==='public_learning/index'?' aria-current="page"':''; ?>>Latihan soal</a><?php endif; ?>
 				<a class="nav-link" href="<?php echo site_url('kursus'); ?>"<?php echo study_navigation_attributes($navigation_view, 'catalog', ! empty($is_content_preview)); ?>>Jelajahi kursus</a>
 				<a class="nav-link" href="<?php echo site_url('ulasan'); ?>"<?php echo strpos($navigation_view, 'reviews/') === 0 && empty($is_content_preview) ? ' aria-current="page"' : ''; ?>>Ulasan</a>
 				<?php if ( ! $current_user): ?><a class="nav-link" href="<?php echo site_url('/'); ?>#cara-belajar">Cara belajar</a>

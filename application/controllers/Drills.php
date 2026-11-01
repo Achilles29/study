@@ -14,8 +14,11 @@ class Drills extends MY_Controller
    if($r['ok']){redirect('latihan/percobaan/'.$r['id'],'location',303);return;}$this->output->set_status_header($r['code']??503);$error=$r['message']??'Latihan belum dapat dimulai. Periksa isian dan riwayat sebelum mencoba lagi; jangan mengirim berulang.';
    foreach($values as &$v){if(!is_string($v)){$v='';}}unset($v);
   }
-  $available=$this->Standalone_model->availability($grade);$subjects=$this->Bank_model->subjects();$quota=$this->Standalone_model->quota($this->current_user['id']);$active=$this->Standalone_model->active($this->current_user['id']);$token=$this->token('mandiri');
-  $this->render_page('drills/index',compact('grade','error','values','available','subjects','quota','active','token')+array('page_title'=>'Latihan Mandiri'));
+  $filter_scopes=$this->Standalone_model->availability('');
+  $selected_grade=study_child_grade($values['grade_id']);
+  $availability_grade=$selected_grade?study_grade_code($selected_grade['id']):$grade;
+  $available=$this->Standalone_model->availability($availability_grade);$quota=$this->Standalone_model->quota($this->current_user['id']);$active=$this->Standalone_model->active($this->current_user['id']);$token=$this->token('mandiri');
+  $this->render_page('drills/index',compact('grade','error','values','available','filter_scopes','quota','active','token')+array('page_title'=>'Latihan Mandiri','load_drill_filters_script'=>TRUE));
  }
  public function exams()
  {

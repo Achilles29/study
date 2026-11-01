@@ -6,7 +6,13 @@ class Bank extends MY_Controller
  public function index()
  {
   $this->require_http_methods(array('GET','HEAD'));$grade=study_grade_filter();$subject=$this->get_scalar_query_param('mapel',10);$status=$this->input->get('status',FALSE)??'all';$question_difficulty=$this->get_scalar_query_param('kesulitan',12);if(!in_array($status,array('all','draft','published','archived'),TRUE)||!in_array($question_difficulty,array('','easy','medium','hard','untagged'),TRUE)||($subject!==''&&!ctype_digit($subject))){show_error('Filter bank soal tidak valid.',400);return;}
-  $report=$this->Bank_model->listing($grade,(int)$subject,$status,$this->get_positive_query_int('halaman'),$question_difficulty);$subjects=$this->Bank_model->subjects();$this->render_page('admin/bank/index',compact('report','grade','subject','status','question_difficulty','subjects')+array('page_title'=>'Bank soal mandiri','admin_section'=>'bank'));
+  $search=$this->get_scalar_query_param('cari',200);$per_page=(int)$this->get_scalar_query_param('baris',3);if(!in_array($per_page,array(10,20,25,50,100),TRUE))$per_page=20;
+  $report=$this->Bank_model->listing($grade,(int)$subject,$status,$this->get_positive_query_int('halaman'),$question_difficulty,$search,$per_page);$subjects=$this->Bank_model->subjects();$this->render_page('admin/bank/index',compact('report','grade','subject','status','question_difficulty','subjects','search','per_page')+array('page_title'=>'Bank soal mandiri','admin_section'=>'bank'));
+ }
+ public function question_preview($id='0')
+ {
+  $this->require_http_methods(array('GET','HEAD'));$record=$this->Bank_model->get($id);if(!$record){show_404();return;}
+  $this->render_page('admin/bank/question_preview',compact('record')+array('page_title'=>'Pratinjau soal #'.(int)$id,'admin_section'=>'bank'));
  }
  public function edit($id='0')
  {

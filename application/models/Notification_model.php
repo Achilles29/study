@@ -100,6 +100,16 @@ class Notification_model extends CI_Model
   if(!$s['enabled'] || empty($s[$category])){return;}
   $this->Telegram_schedule_model->enqueue($s,$key,$category,$title,$body,$path);
  }
+ public function question_report_created($report)
+ {
+  $s=$this->rows('SELECT * FROM st_notification_config WHERE id=1 FOR UPDATE')[0];
+  $labels=array('wrong_key'=>'Kunci jawaban diduga salah','bad_explanation'=>'Pembahasan bermasalah','unclear'=>'Soal atau gambar tidak jelas','bad_options'=>'Pilihan jawaban bermasalah','other'=>'Masalah lain');
+  $title='Laporan soal #'.(int)$report['id'].' · '.($labels[$report['category']]??'Soal perlu ditinjau');
+  $body='Soal '.(int)$report['question_number'].' pada '.$this->plain_label($report['question_title'],'latihan').' dilaporkan. Buka laporan untuk meninjau soal dan alasannya.';
+  $path='kelola/laporan-soal/'.(int)$report['id'];$key='question-report:'.(int)$report['id'];
+  $this->notify($this->admins(),$key,'help',$title,$body,$path);
+  $this->queue($s,$key,'help',$title,$body,$path);
+ }
  public function collect()
  {
   return $this->study_transaction->run($this->db,function(){

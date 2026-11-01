@@ -1,0 +1,14 @@
+<?php $this->load->view('english_course/top'); ?>
+<section class="eh-panel"><?php $this->load->view('english_course/mentor',array('mentor'=>'pijar','mentor_message'=>'Mau mengulang pola atau menjelajahi cerita? Pilih aktivitas yang sesuai dengan materi yang sedang kamu pelajari.')); ?><header class="eh-section-heading"><p class="eh-label">PRAKTIK TAMBAHAN</p><h1>Latih lagi. Lalu pakai dalam cerita.</h1><p>Pilih latihan dasar untuk memperkuat pola, atau English Quest untuk memakai bahasa dalam petualangan. Setiap aktivitas terhubung ke materi English Hack yang relevan.</p></header>
+<div class="eh-callout"><strong>Aktivitas pendamping, progres tersendiri.</strong><p>Hasil tersimpan di riwayat Arena. Kelulusan level mengikuti latihan unit, tugas speaking/writing, checkpoint, dan proyek akhir English Hack. Rekomendasi level membantu memilih aktivitas; terjemahan tersedia untuk membantu membaca cerita.</p></div>
+<form method="get" class="ec-companion-filters" aria-label="Filter latihan pendamping">
+ <label>Level materi<select name="level"><option value="">Semua level</option><?php foreach($content['levels'] as $l): ?><option value="<?php echo $l['id']; ?>"<?php echo $filter_level===$l['id']?' selected':''; ?>><?php echo html_escape($l['cefr']); ?></option><?php endforeach; ?></select></label>
+ <label>Jenis aktivitas<select name="jenis"><?php foreach(array(''=>'Semua aktivitas','english'=>'Latihan tambahan','quest'=>'English Quest') as $key=>$label): ?><option value="<?php echo $key; ?>"<?php echo $filter_kind===$key?' selected':''; ?>><?php echo $label; ?></option><?php endforeach; ?></select></label>
+ <label>Topik<select name="topik"><option value="">Semua topik</option><?php foreach($topics as $key=>$label): ?><option value="<?php echo $key; ?>"<?php echo $filter_topic===$key?' selected':''; ?>><?php echo html_escape($label); ?></option><?php endforeach; ?></select></label>
+ <button class="eh-btn" type="submit">Terapkan</button><a href="<?php echo site_url('belajar/kelas-inggris/pendamping'); ?>">Reset</a>
+</form>
+<p><?php echo count($packs); ?> aktivitas sesuai pilihan.</p>
+<?php $this->load->view('english_course/companion_cards',array('packs'=>$packs,'show_unit_links'=>TRUE)); ?>
+<?php if(!$packs): ?><div class="eh-card"><h2>Belum ada pendamping untuk pilihan ini</h2><p>Materi dan tugas pada level English Hack tetap tersedia. Pilih topik lain atau kembali ke kelas.</p><a class="eh-btn" href="<?php echo site_url('belajar/kelas-inggris').($filter_level!==''?'?level='.rawurlencode($filter_level):''); ?>">Kembali belajar</a></div><?php endif; ?>
+<div class="ec-legacy"><a href="<?php echo site_url('belajar/arena/game/kelas-inggris?versi=lama'); ?>">Arsip lengkap Stage 1</a> · <a href="<?php echo site_url('belajar/arena/riwayat'); ?>">Riwayat aktivitas Arena</a></div></section>
+<?php $this->load->view('english_course/bottom'); ?>

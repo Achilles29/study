@@ -1,7 +1,5 @@
-<section class="auth-shell container py-5"><div class="auth-layout auth-layout-complete">
-<?php $this->load->view('auth/learning_panel'); ?>
-<div class="auth-card">
-<p class="eyebrow"><i class="bi bi-check-circle me-2" aria-hidden="true"></i>Satu langkah lagi</p><h1 class="h2">Lengkapi akunmu</h1><p class="verified-email"><i class="bi bi-patch-check-fill me-2" aria-hidden="true"></i>Email terverifikasi Google<br><strong class="text-break"><?php echo html_escape($email); ?></strong></p><p class="small text-secondary">Selesaikan dalam 10 menit sejak mulai dengan Google. Email mengikuti akun Google yang dipilih.</p>
+<?php $this->load->view('auth/page_open',array('auth_scene'=>'complete')); ?>
+<p class="eyebrow"><i class="bi bi-check-circle me-2" aria-hidden="true"></i>Satu langkah lagi</p><h1>Kenalan lebih dekat, yuk.</h1><p class="verified-email"><i class="bi bi-patch-check-fill me-2" aria-hidden="true"></i>Email terverifikasi Google<br><strong class="text-break"><?php echo html_escape($email); ?></strong></p><p class="small text-secondary">Selesaikan dalam 10 menit sejak mulai dengan Google. Email mengikuti akun Google yang dipilih.</p>
 <?php if ($submit_error): ?><div class="alert alert-warning" role="alert"><?php echo html_escape($submit_error); ?></div><?php endif; ?>
 <?php echo form_open('auth/google/daftar'); ?>
 <input type="hidden" name="policy_hash" value="<?php echo html_escape($policy['hash'] ?? ''); ?>">
@@ -14,4 +12,4 @@
 <div class="form-check mb-2"><input class="form-check-input" id="agree-terms" name="agree_terms" value="1" type="checkbox" required aria-describedby="consent-note"><label class="form-check-label" for="agree-terms">Saya dewasa/orang tua dan menyetujui <a href="<?php echo site_url('privasi'); ?>" target="_blank" rel="noopener">privasi &amp; syarat layanan</a> serta penggunaan data Google untuk akun ini.</label></div>
 <p class="small text-secondary mb-3" id="consent-note">Data akun: nama, email, dan tautan Google. Akun anak dibuat oleh orang tua. Tidak termasuk persetujuan iklan atau analitik.</p>
 <button type="submit" class="btn btn-primary w-100"><i class="bi bi-arrow-right-circle me-2" aria-hidden="true"></i>Buat akun Project Pintar</button><?php echo form_close(); ?><p class="mt-3 mb-0"><a href="<?php echo site_url('daftar'); ?>">Gunakan akun Google lain</a></p>
-</div></div></section>
+<?php $this->load->view('auth/page_close'); ?>

@@ -263,3 +263,8 @@ body.theme-child-early, body.theme-child-primary, body.theme-child-secondary { -
 .google-signin-button:hover:not(:disabled) { background: #f8f9fa; }
 .google-signin-button:focus-visible { outline: 3px solid var(--primary-dark); outline-offset: 3px; }
 .google-signin-button:disabled { cursor: not-allowed; color: #747775; }
+
+/* Landing trial and anonymous question flow. */
+.guest-trial-card{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:2rem;padding:clamp(1.25rem,3vw,2.75rem);border:1px solid #d5cfff;border-radius:1.6rem;background:linear-gradient(130deg,#f1edff,#edf9f4)}
+.guest-trial-card h2{font-weight:800;letter-spacing:-.03em}.guest-trial-card p{line-height:1.75}.guest-trial-action{padding:1.5rem;background:#fff;border:1px solid #dce2ed;border-radius:1.1rem;align-self:center;min-width:0}.guest-trial-action select{max-width:100%}.guest-trial-result{padding:1.75rem;border-radius:1.2rem;background:#eff6ff;border:1px solid #d2dcf0}.guest-trial-option{display:flex;gap:.8rem;align-items:flex-start;padding:1rem;border:1px solid #d9deea;border-radius:.8rem;margin-bottom:.75rem;cursor:pointer}.guest-trial-option:has(input:checked){background:#efecff;border-color:#6c5ce7}.guest-trial-option input{margin-top:.35rem;flex-shrink:0}.guest-trial-option span{min-width:0;overflow-wrap:anywhere}.guest-trial-option img{max-width:100%;height:auto}
+@media(max-width:767.98px){.guest-trial-card{grid-template-columns:1fr;gap:1.25rem}.guest-trial-action{padding:1.1rem}}

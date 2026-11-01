@@ -141,6 +141,11 @@ class Account_model extends CI_Model
 		$this->db->group_start()->where('username', $identity)->or_where('email', $identity)->group_end();
 		$user = $this->db->get()->row_array();
 
+		if (study_valid_password($password) && $user && $user['status']==='pending' && password_verify($password,$user['password_hash'])) {
+			$pending=$this->db->query("SELECT id FROM st_audit_events WHERE entity_id=? AND event_type='account.registration_pending' LIMIT 1",array($user['id']));
+			if($pending && $pending->num_rows())return array('ok'=>FALSE,'throttled'=>FALSE,'pending_activation'=>TRUE,'email'=>$user['email']);
+		}
+
 		if (study_valid_password($password) && $user && $user['status'] === 'active' && password_verify($password, $user['password_hash']))
 		{
 			$identity_hash = $this->digest('identity', $identity);

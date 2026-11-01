@@ -16,7 +16,7 @@
 <h2 class="h4"><?php echo array('halaman'=>'Kelompok halaman','pengguna'=>'Akun terdaftar & tamu per IP','log'=>'Detail akses · hanya Superadmin')[$tab]; ?></h2>
 <?php if($tab==='pengguna'): ?><p class="text-secondary">Akun login dikelompokkan menurut akun, tamu menurut IP. Satu IP dapat dipakai banyak orang; satu orang dapat berganti IP. Catatan sebelum login tidak digabung ke akun. Akun anak dan pengelola tetap dikecualikan.</p><?php endif; ?>
 <p class="small text-secondary" id="traffic-table-help">Kepala tabel dan navigasi bawah tetap terlihat saat isi tabel digulir. Geser ke samping pada layar kecil. Label “Belum terindikasi” bukan kepastian manusia.</p>
-<div class="traffic-results mb-4">
+<div class="traffic-results<?php echo $tab==='log'?' traffic-results-log':''; ?> mb-4">
 <div class="traffic-log-scroll" role="region" aria-label="Hasil monitoring trafik" aria-describedby="traffic-table-help" tabindex="0">
 <table class="table table-striped table-hover align-middle traffic-log-table mb-0"><caption class="visually-hidden">Kunjungan sesuai filter, waktu WIB</caption>
 <thead><tr>

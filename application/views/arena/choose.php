@@ -17,7 +17,8 @@
 		<?php if ($pack['game_type'] === 'math' && $settings['timer'] === '1' && $current_user['learning_stage'] !== 'early_childhood'): ?>
 	<div class="mb-3"><label class="form-label" for="mode">Cara bermain</label><select class="form-select" id="mode" name="mode"><option value="calm">Santai · tanpa timer</option><option value="timed">Tantangan waktu · <?php echo (int) json_decode($pack['content_json'], TRUE)['duration']; ?> detik</option></select></div>
 	<?php else: ?><input type="hidden" name="mode" value="calm"><p class="small text-secondary">Tanpa timer.<?php if (in_array($pack['game_type'], array('memory', 'word', 'flashcard'), TRUE)): ?> Akun TK memakai babak pendek: 4 pasangan atau 5 kata/kartu.<?php endif; ?></p><?php endif; ?>
-	<button class="btn btn-primary" type="submit">Mulai bermain</button><?php echo form_close(); ?>
+	<button class="btn btn-primary" type="submit"><?php echo $pack['game_type']==='english'?'Mulai latihan tambahan':'Mulai bermain'; ?></button><?php echo form_close(); ?>
 	<?php elseif(!$unlocked||$settings['enabled']!=='1'||!$pack['enabled']): ?><div class="alert alert-warning"><?php echo ! $unlocked ? ($pack['game_type'] === 'english' ? 'Tinjau seluruh pelajaran terkait untuk membuka evaluasi ini.' : ($pack['game_type'] === 'quest' ? 'Selesaikan episode sebelumnya untuk membuka petualangan ini.' : 'Selesaikan level Math Expedition sebelumnya untuk membuka level ini.')) : 'Permainan sedang dinonaktifkan. Riwayat tidak dihapus.'; ?></div><?php endif; ?>
 	</div>
+<?php $this->load->view('arena/english_related'); ?>
 </section>

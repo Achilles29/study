@@ -6,15 +6,6 @@ class Auth extends MY_Controller
 	public function sign_up()
 	{
 		$this->require_http_methods(array('GET', 'HEAD', 'POST'));
-		if (ENVIRONMENT === 'production' || getenv('STUDY_QA_SSO_ONLY') === '1')
-		{
-			if ($this->current_user) { redirect(study_account_landing($this->current_user)); return; }
-			if ($this->input->method(TRUE) === 'POST') { show_error('Pendaftaran email/sandi belum dibuka. Gunakan Daftar dengan Google.', 403); return; }
-			$this->load->model('Google_auth_model');
-			$c = $this->Google_auth_model->config_public();
-			$this->output->set_header('Cache-Control: private, no-store');
-			$this->render_page('auth/google_sign_up', array('page_title' => 'Daftar dengan Google', 'google_enabled' => $c['enabled'] && $c['registration_enabled'] && $this->Google_auth_model->registration_policy())); return;
-		}
 
 		if ($this->current_user)
 		{
@@ -22,18 +13,23 @@ class Auth extends MY_Controller
 			return;
 		}
 
+		$this->output->set_header('Cache-Control: private, no-store');
+		$this->load->model(array('Google_auth_model','Email_registration_model'));
+		$policy = $this->Google_auth_model->registration_policy();
+		$google_config = $this->Google_auth_model->config_public();
+		$google_enabled = $google_config['enabled'] && $google_config['registration_enabled'] && $policy;
 		$errors = array();
 		$submit_error = NULL;
 		if ($this->input->method(TRUE) === 'POST')
 		{
-			$fields = array('account_kind', 'username', 'email', 'display_name', 'password', 'password_confirm', 'agree_terms');
+			$fields = array('account_kind', 'username', 'email', 'display_name', 'password', 'password_confirm', 'agree_terms', 'website', 'policy_hash');
 			foreach ($fields as $field)
 			{
 				$value = $this->input->post($field, FALSE);
 				if ($value !== NULL && ! is_string($value))
 				{
-					$submit_error = 'Periksa kembali data yang diisi.';
-					break;
+					show_error('Periksa kembali data yang diisi.', 400);
+					return;
 				}
 			}
 
@@ -45,26 +41,21 @@ class Auth extends MY_Controller
 				$this->form_validation->set_rules('display_name', 'Nama tampilan', 'required|trim|min_length[2]|max_length[120]');
 				$this->form_validation->set_rules('password', 'Kata sandi', 'required|min_length[12]|study_valid_password[12]');
 				$this->form_validation->set_rules('password_confirm', 'Ulangi kata sandi', 'required|matches[password]');
-				$this->form_validation->set_rules('agree_terms', 'Persetujuan', 'required');
+				$this->form_validation->set_rules('agree_terms', 'Persetujuan', 'required|in_list[yes]');
 
 				if ($this->form_validation->run())
 				{
-					$account = $this->Account_model->register_adult_or_parent(
-						$this->input->post('account_kind', TRUE),
-						strtolower($this->input->post('username', TRUE)),
-						strtolower($this->input->post('email', TRUE)),
-						$this->input->post('display_name', TRUE),
-						$this->input->post('password', FALSE)
-					);
-
-					if ($account)
+					$result = $this->Email_registration_model->register($this->input->post(NULL, FALSE), $_SERVER['REMOTE_ADDR'] ?? NULL);
+					if ($result['ok'])
 					{
-						$this->session->set_flashdata('success', 'Akun berhasil dibuat. Silakan masuk untuk mulai.');
-						redirect('masuk');
+						$this->session->set_userdata('activation_email',strtolower(trim($this->input->post('email',FALSE))));
+						$this->session->set_flashdata($result['email_sent']?'success':'error',$result['email_sent']?'Email aktivasi sudah dikirim. Akun belum aktif sampai kamu mengonfirmasi email.':'Pendaftaran tersimpan, tetapi pengiriman email belum dapat dipastikan. Akun belum aktif. Periksa kotak masuk atau kirim ulang setelah 60 detik.');
+						redirect('daftar/verifikasi', 'location', 303);
 						return;
 					}
-
-					$submit_error = 'Akun belum dapat dibuat. Periksa apakah nama pengguna atau email sudah digunakan, lalu coba lagi.';
+					$this->output->set_status_header($result['code'] ?? 503);
+					$messages = array('policy_changed'=>'Kebijakan pendaftaran berubah. Muat ulang halaman, baca kebijakan terbaru, lalu coba lagi.', 'throttled'=>'Batas pendaftaran pada jaringan ini sementara tercapai. Coba kembali satu jam lagi atau masuk ke akun yang sudah dibuat.', 'identity_used'=>'Nama pengguna atau email sudah digunakan. Masuk ke akunmu atau gunakan data lain.');
+					$submit_error = $messages[$result['reason'] ?? ''] ?? 'Akun belum dapat dibuat. Periksa data, lalu coba kembali. Tidak ada akun yang dibuat sebagian.';
 				}
 				else
 				{
@@ -76,7 +67,9 @@ class Auth extends MY_Controller
 		$this->render_page('auth/sign_up', array(
 			'page_title' => 'Buat akun belajar',
 			'form_errors' => $errors,
-			'submit_error' => $submit_error
+			'submit_error' => $submit_error,
+			'google_enabled' => $google_enabled,
+			'policy' => $policy
 		));
 	}
 
@@ -117,6 +110,11 @@ class Auth extends MY_Controller
 						return;
 					}
 
+					if (!empty($result['pending_activation'])) {
+						$this->session->set_userdata('activation_email',$result['email']);
+						$this->session->set_flashdata('notice','Akunmu menunggu verifikasi email. Buka tautan aktivasi atau minta kirim ulang di sini.');
+						redirect('daftar/verifikasi','location',303);return;
+					}
 					$submit_error = $result['throttled']
 						? 'Terlalu banyak percobaan masuk. Tunggu beberapa menit, lalu coba lagi.'
 						: 'Nama pengguna/email atau kata sandi belum benar.';

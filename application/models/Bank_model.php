@@ -186,12 +186,20 @@ class Bank_model extends CI_Model
   $q=$this->rows('SELECT q.*,b.fingerprint,b.image_json,b.question_difficulty FROM st_bank_questions b JOIN st_questions q ON q.id=b.question_id WHERE q.id=?',array($id))[0]??NULL;if(!$q){return NULL;}
   $q['options']=$this->rows('SELECT * FROM st_question_options WHERE question_id=? ORDER BY sort_order,id',array($id));$q['scopes']=$this->rows('SELECT s.*,c.name subject_name,g.name grade_name FROM st_bank_scopes s JOIN st_categories c ON c.id=s.subject_id JOIN st_learning_grades g ON g.id=s.grade_id WHERE s.question_id=? ORDER BY g.sort_order,c.name',array($id));$q['image']=$q['image_json']?json_decode($q['image_json'],TRUE):NULL;return $q;
  }
- public function listing($grade,$subject,$status,$page,$question_difficulty='')
+ public function listing($grade,$subject,$status,$page,$question_difficulty='',$search='',$per_page=20)
  {
+  $per_page=in_array((int)$per_page,array(10,20,25,50,100),TRUE)?(int)$per_page:20;
+  $search=mb_substr(trim((string)$search),0,200);
   $where=' FROM st_bank_questions b JOIN st_questions q ON q.id=b.question_id WHERE 1=1';$args=array();if($status!=='all'){$where.=' AND q.status=?';$args[]=$status;}
+  if($search!==''){
+   $id=ltrim($search,'#');
+   if(ctype_digit($id)){$where.=" AND (q.id=? OR q.prompt LIKE ? ESCAPE '!')";$args[]=$id;}
+   else{$where.=" AND q.prompt LIKE ? ESCAPE '!'";}
+   $args[]='%'.$this->db->escape_like_str($search).'%';
+  }
   if($question_difficulty!==''){$where.=' AND b.question_difficulty'.($question_difficulty==='untagged'?' IS NULL':'=?');if($question_difficulty!=='untagged')$args[]=$question_difficulty;}
   if($grade!==''||$subject){$where.=' AND EXISTS(SELECT 1 FROM st_bank_scopes s WHERE s.question_id=q.id';if($grade!==''){$where.=' AND s.grade_id=?';$args[]=study_grades()[$grade]['id']??0;}if($subject){$where.=' AND s.subject_id=?';$args[]=$subject;}$where.=')';}
-  $total=(int)$this->rows('SELECT COUNT(*) n'.$where,$args)[0]['n'];$page=min(max(1,(int)$page),max(1,(int)ceil($total/20)));return array('rows'=>$this->rows('SELECT q.id,q.prompt,q.status,q.content_version,b.image_json,b.question_difficulty'.$where.' ORDER BY q.id DESC LIMIT 20 OFFSET '.(($page-1)*20),$args),'total'=>$total,'page'=>$page);
+  $total=(int)$this->rows('SELECT COUNT(*) n'.$where,$args)[0]['n'];$page=min(max(1,(int)$page),max(1,(int)ceil($total/$per_page)));return array('rows'=>$this->rows('SELECT q.id,q.prompt,q.status,q.content_version,b.image_json,b.question_difficulty'.$where.' ORDER BY q.id DESC LIMIT '.$per_page.' OFFSET '.(($page-1)*$per_page),$args),'total'=>$total,'page'=>$page,'per_page'=>$per_page);
  }
  private function add_scope($id,$q){$this->db->query('INSERT INTO st_bank_scopes(question_id,subject_id,grade_id,difficulty) VALUES(?,?,?,?) ON DUPLICATE KEY UPDATE question_id=question_id',array($id,$q['subject_id'],$q['grade_id'],$q['difficulty']));}
  public function remove_scope($user,$id,$revision,$subject,$grade,$difficulty)

@@ -68,6 +68,10 @@
 .admin-shell .page-section { padding-top: 28px; }
 .admin-shell .site-footer { background: transparent; }
 .admin-shell .table-responsive { max-height: min(70vh, 44rem); overflow: auto; }
+.admin-shell .bank-question-table { min-width: 48rem; }
+.admin-shell .bank-question-table th:nth-child(2), .admin-shell .bank-question-table td:nth-child(2) { min-width: 18rem; }
+.admin-shell .bank-question-table thead th { text-align: center; }
+.admin-shell .bank-question-table tbody td:last-child { text-align: center; }
 .admin-shell .table-responsive table.table thead th { position: sticky; top: 0; z-index: 3; background: #f3f5fa; box-shadow: 0 2px 0 #dfe2eb; }
 .table-tools { display: flex; align-items: end; flex-wrap: wrap; gap: .7rem; padding: .8rem 0; }
 .table-tools-field { display: grid; gap: .25rem; min-width: 10rem; font-size: .82rem; font-weight: 650; }
@@ -147,6 +151,8 @@
 .traffic-results .traffic-log-table thead th { position:sticky; top:0; z-index:2; white-space:normal; box-shadow:0 2px 0 #cad4e8; }
 .traffic-results-footer { flex-shrink:0; padding:.75rem 1rem; border-top:1px solid #cbd5e1; background:#edf2ff; color:#182a54; }
 .traffic-results .traffic-log-scroll:focus-visible { outline-offset:-3px; }
+.traffic-results-log { max-height:none; }
+.traffic-results-log .traffic-log-scroll { max-height:85vh; max-height:85dvh; flex-shrink:0; }
 @media print {
  .admin-sidebar, .admin-topbar, .site-header, .site-footer, .skip-link, .monitor-filters, .monitor-tabs, .no-print { display: none !important; }
  .admin-workspace { margin: 0 !important; }

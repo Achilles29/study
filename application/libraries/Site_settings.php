@@ -52,7 +52,7 @@ class Site_settings
 				'translation' => array('label' => 'Terjemahan dialog', 'type' => 'select', 'options' => array('1' => 'Terbuka', '0' => 'Dibuka peserta saat diperlukan'), 'default' => '1'),
 				'audio' => array('label' => 'Bantuan suara perangkat', 'type' => 'select', 'options' => array('1' => 'Opsional jika suara Inggris lokal tersedia', '0' => 'Nonaktif'), 'default' => '1')
 			)),
-			'english' => array('title' => 'Kelas Bahasa Inggris', 'fields' => array(
+			'english' => array('title' => 'Latihan tambahan Inggris (Stage 1)', 'fields' => array(
 				'enabled' => array('label' => 'Ketersediaan kelas', 'type' => 'select', 'options' => array('1' => 'Aktif', '0' => 'Jeda; riwayat tetap tersedia'), 'default' => '1'),
 				'pass_score' => array('label' => 'Ambang evaluasi babak baru (bukan sertifikasi bahasa)', 'type' => 'select', 'options' => array('60' => '60%', '75' => '75%', '80' => '80%', '100' => '100%'), 'default' => '75'),
 				'translation' => array('label' => 'Terjemahan pada materi baca', 'type' => 'select', 'options' => array('1' => 'Terbuka', '0' => 'Dibuka peserta saat diperlukan'), 'default' => '1'),
@@ -61,9 +61,9 @@ class Site_settings
 			'umum' => array('title' => 'Umum & identitas situs', 'fields' => array(
 				'brand_name' => array('label' => 'Nama situs', 'type' => 'text', 'max' => 60, 'required' => TRUE, 'default' => 'Project Pintar'),
 				'tagline' => array('label' => 'Pesan footer', 'type' => 'text', 'max' => 180, 'required' => TRUE, 'default' => 'Belajar sedikit demi sedikit, tumbuh setiap hari.'),
-				'seo_title' => array('label' => 'Judul beranda untuk mesin pencari (tanpa nama situs)', 'type' => 'text', 'max' => 100, 'required' => TRUE, 'default' => 'Latihan Soal Online SD Kelas 1–6 dan Materi Gratis'),
+				'seo_title' => array('label' => 'Judul beranda untuk mesin pencari (tanpa nama situs)', 'type' => 'text', 'max' => 100, 'required' => TRUE, 'default' => 'Latihan Soal & Belajar Online SD, SMP, SMA dan Umum'),
 				'google_site_verification' => array('label'=>'Kode verifikasi Google Search Console (nilai content saja, opsional)', 'type'=>'text', 'max'=>160, 'required'=>FALSE, 'default'=>''),
-				'seo_description' => array('label' => 'Deskripsi beranda untuk mesin pencari', 'type' => 'textarea', 'max' => 180, 'required' => TRUE, 'default' => 'Latihan soal online SD kelas 1–6 dengan pembahasan, materi gratis, dan flashcard. Belajar Matematika, Bahasa Indonesia, dan Bahasa Inggris bersama Project Pintar.'),
+				'seo_description' => array('label' => 'Deskripsi beranda untuk mesin pencari', 'type' => 'textarea', 'max' => 180, 'required' => TRUE, 'default' => 'Belajar online untuk SD, SMP, SMA/SMK dan umum. Materi, latihan soal dengan pembahasan, simulasi ujian, dan English Hack. Coba 3 sesi latihan gratis tanpa akun.'),
 				'support_email' => array('label' => 'Email dukungan (opsional, tampil publik)', 'type' => 'email', 'max' => 190, 'required' => FALSE, 'default' => ''),
 				'brand_icon' => array('label' => 'Simbol cadangan (logo resmi tetap Pijar)', 'type' => 'select', 'options' => array('bi-stars' => 'Bintang', 'bi-book' => 'Buku', 'bi-lightbulb' => 'Ide belajar'), 'default' => 'bi-stars')
 			)),

@@ -5,18 +5,25 @@ defined('BASEPATH') OR exit('No direct script access allowed');
 class Public_learning_model extends CI_Model
 {
 	private $catalog = NULL;
+	private $subject_catalog = NULL;
 	public function subjects()
 	{
-		return array(
+		if($this->subject_catalog!==NULL)return $this->subject_catalog;
+		$definitions = array(
 			'matematika' => array('label'=>'Matematika', 'category'=>'matematika', 'intro'=>'Belajar memahami bilangan, pola, bentuk, pengukuran, dan data melalui contoh serta langkah penyelesaian.'),
 			'bahasa-indonesia' => array('label'=>'Bahasa Indonesia', 'category'=>'bahasa-indonesia', 'intro'=>'Latih pemahaman bacaan, kosakata, dan cara menyampaikan gagasan. Baca teks dengan teliti sebelum memilih jawaban.'),
-			'bahasa-inggris' => array('label'=>'Bahasa Inggris', 'category'=>'bahasa-inggris', 'intro'=>'Kenali kosakata dan ungkapan sehari-hari melalui teks pendek. Kelas 1–2 merupakan pengayaan pengenalan bahasa.'),
+			'bahasa-inggris' => array('label'=>'Bahasa Inggris', 'category'=>'bahasa-inggris', 'intro'=>'Pelajari kosakata, pola kalimat, ungkapan, dan pemahaman teks bahasa Inggris sesuai tingkat belajarmu.'),
 			'ipas' => array('label'=>'IPAS', 'category'=>'ipas', 'intro'=>'Pelajari alam dan kehidupan masyarakat dengan pengamatan, hubungan sebab-akibat, dan contoh sekitar. IPAS tersedia mulai kelas 3.'),
 			'pendidikan-pancasila' => array('label'=>'Pendidikan Pancasila', 'category'=>'ppkn', 'intro'=>'Pahami nilai Pancasila, aturan, tanggung jawab, dan kebersamaan melalui situasi sehari-hari.'),
 			'pjok' => array('label'=>'PJOK', 'category'=>'penjaskes', 'intro'=>'Kenali gerak, kebiasaan sehat, dan keselamatan. Kuis menguji pengetahuan; praktik gerak tetap membutuhkan tempat aman dan pendamping.'),
 			'seni-budaya' => array('label'=>'Seni Budaya', 'category'=>'seni-budaya', 'intro'=>'Jelajahi pengayaan rupa, musik, tari, dan teater. Jawaban kuis tidak menggantikan pengalaman berkarya dan praktik.')
 		);
+		$q=$this->db->query("SELECT slug,name FROM st_categories WHERE status='active' ORDER BY sort_order,id");
+		if(!$q)throw new RuntimeException('Public subjects unavailable.');
+		$mapped=array_column($definitions,'category');foreach($q->result_array() as $row)if(!in_array($row['slug'],$mapped,TRUE))$definitions[$row['slug']]=array('label'=>$row['name'],'category'=>$row['slug'],'intro'=>'Pelajari '.$row['name'].' melalui materi bertahap, contoh soal, dan pembahasan sesuai kelas.');
+		return $this->subject_catalog=$definitions;
 	}
+	public function grade_label($grade){return 'Kelas '.(int)$grade.' '.($grade<=6?'SD':($grade<=9?'SMP':'SMA/SMK'));}
 	public function grade_intro($grade)
 	{
 		$intro = array(
@@ -27,7 +34,7 @@ class Public_learning_model extends CI_Model
 			5=>'Gunakan materi untuk membandingkan informasi, menyusun alasan, dan menyelesaikan masalah bertahap. Baca pembahasan untuk memeriksa langkah berpikirmu.',
 			6=>'Tinjau kembali konsep dan hubungkan beberapa langkah penyelesaian. Rangkaian ini membantu belajar, bukan bocoran atau prediksi soal ujian sekolah.'
 		);
-		return $intro[$grade] ?? '';
+		return $intro[$grade] ?? ($grade>=7&&$grade<=9?'Kembangkan pemahaman konsep, penalaran, dan keterampilan belajar melalui materi SMP dan latihan soal dengan pembahasan.':($grade>=10&&$grade<=12?'Perdalam materi SMA/SMK, latih pemecahan masalah, dan persiapkan evaluasi belajar dengan pembahasan bertahap.':''));
 	}
 	public function courses($grade = NULL, $subject = NULL)
 	{
@@ -36,7 +43,7 @@ class Public_learning_model extends CI_Model
 			$q = $this->db->query("SELECT c.id,c.title,c.slug,c.summary,c.source_note,c.rights_status,c.updated_at,c.published_at,g.code,cat.slug category_slug
 				FROM st_courses c JOIN st_learning_grades g ON g.id=c.grade_id JOIN st_categories cat ON cat.id=c.category_id
 				WHERE c.status='published' AND c.is_free=1 AND c.rights_status IN ('owned','licensed','public_domain')
-				AND g.code IN ('sd_1','sd_2','sd_3','sd_4','sd_5','sd_6') AND cat.status='active'
+				AND g.code REGEXP '^(sd_[1-6]|smp_[7-9]|sma_1[0-2])$' AND cat.status='active'
 				AND EXISTS(SELECT 1 FROM st_course_sections s JOIN st_lessons l ON l.section_id=s.id WHERE s.course_id=c.id AND l.status='published' AND l.rights_status IN ('owned','licensed','public_domain') AND CHAR_LENGTH(TRIM(l.body_text))>=300)
 				ORDER BY g.sort_order,cat.sort_order,c.id LIMIT 2000");
 			if ($q === FALSE) { throw new RuntimeException('Public catalog unavailable.'); }
@@ -47,7 +54,7 @@ class Public_learning_model extends CI_Model
 				foreach ($subjects as $key=>$definition)
 				{
 					if ($definition['category'] !== $row['category_slug']) { continue; }
-					$row['grade']=(int)substr($row['code'],3); $row['subject']=$key; $row['subject_label']=$definition['label'];
+					$row['grade']=(int)substr($row['code'],strrpos($row['code'],'_')+1); $row['subject']=$key; $row['subject_label']=$definition['label'];
 					$row['public_path']='latihan-soal/kelas-'.$row['grade'].'/'.$key;
 					$this->catalog[]=$row; break;
 				}
@@ -97,7 +104,7 @@ class Public_learning_model extends CI_Model
 	{
 		$items=array(array('label'=>'Beranda','path'=>''),array('label'=>'Latihan soal','path'=>'latihan-soal'));
 		if($context) {
-			$items[]=array('label'=>'Kelas '.$context['grade'].' SD','path'=>'latihan-soal/kelas-'.$context['grade']);
+			$items[]=array('label'=>$this->grade_label($context['grade']),'path'=>'latihan-soal/kelas-'.$context['grade']);
 			$items[]=array('label'=>$context['subject_label'],'path'=>$context['public_path']);
 			$items[]=array('label'=>$context['title'],'path'=>'kursus/'.$context['slug']);
 		}

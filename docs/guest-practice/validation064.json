@@ -1,0 +1,34 @@
+{
+  "viewports": [
+    1440,
+    390,
+    320
+  ],
+  "cascade": "class resets subject and count; subject limits count to stock and 50",
+  "sessionCounts": [
+    3,
+    10,
+    1
+  ],
+  "quota": "three per IP across browsers, forwarding header spoof ignored",
+  "result": "score 100, correct answers and honest missing-explanation message",
+  "images": "owner 200; different browser 404",
+  "answerLeak": "none before completion",
+  "csrf": "invalid token 403",
+  "resumeCookie": "24h HttpOnly SameSite=Lax; regular session removal does not lose practice",
+  "browserErrors": [],
+  "modelTests": "PASS: all scopes, counts, ownership, replay, retention, rollback and legacy migration",
+  "concurrentLastSlot": "PASS: one success, one busy; total usage 3",
+  "production": {
+    "status": 200,
+    "grades": [
+      "SD Kelas 2",
+      "SD Kelas 5"
+    ],
+    "scopes": 12,
+    "questions": 1519,
+    "invalidOptions": 0,
+    "unreadableImages": 0,
+    "missingWrittenExplanations": 1274
+  }
+}

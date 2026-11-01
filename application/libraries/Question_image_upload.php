@@ -53,7 +53,7 @@ class Question_image_upload
   try {
    foreach ($selected as $name=>$file) {
     $result = $this->store->from_upload($file);
-    if ($result['status'] !== 'ok') { throw new RuntimeException($result['message']); }
+    if ($result['status'] !== 'ok') { throw new RuntimeException('Lampiran "'.mb_substr($name,0,180).'": '.$result['message']); }
     $images[$name] = $result['image'] + array('original_name'=>$name);
    }
    return $images;

@@ -58,7 +58,7 @@
    <input class="form-control" type="file" name="images[]" id="images" accept="image/png,image/jpeg" multiple aria-describedby="images-selection-help images-help images-status" data-question-images>
    <input type="hidden" name="images_expected" value="">
    <p class="small mt-2 mb-1" id="images-selection-help"><strong>Blok/pilih semua gambar sekaligus</strong>, lalu Buka/Open. Memilih ulang mengganti pilihan sebelumnya.</p>
-   <p class="small text-secondary mb-1" id="images-help">Hingga 500 PNG/JPEG · 3 MiB per gambar · 32 MiB total.</p>
+   <p class="small text-secondary mb-1" id="images-help">Hingga 500 PNG/JPEG · 3 MiB per gambar · 32 MiB total. Gambar kecil tetap diterima, termasuk 1×1 piksel, selama berkas dapat dibaca.</p>
    <p class="small mb-2" id="images-status" role="status" aria-live="polite">Belum ada lampiran dipilih.</p>
    <p class="small mb-2">Otomatis: <code>soal7.jpg</code> → gambar di atas soal nomor 7. Gunakan penanda hanya untuk posisi khusus atau pilihan jawaban.</p>
    <details class="border rounded p-3" id="import-image-guide">

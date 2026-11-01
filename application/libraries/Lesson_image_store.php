@@ -176,7 +176,7 @@ class Lesson_image_store
 				$dimensions = getimagesizefromstring($bytes);
 				if ($dimensions === FALSE || ! isset($dimensions[0], $dimensions[1], $dimensions['mime']) || $dimensions['mime'] !== $mime || $dimensions[0] < 1 || $dimensions[1] < 1 || $dimensions[0] > self::MAX_DIMENSION || $dimensions[1] > self::MAX_DIMENSION || $dimensions[0] * $dimensions[1] > self::MAX_PIXELS) { return $this->failure(); }
 				if ( ! $this->enough_memory($dimensions[0] * $dimensions[1])) { return $this->failure('unavailable'); }
-				$decoded = imagecreatefromstring($bytes);
+				$decoded = $this->decode_pixels($bytes);
 				if ($decoded === FALSE || imagesx($decoded) !== $dimensions[0] || imagesy($decoded) !== $dimensions[1]) { return $this->failure(); }
 				unset($bytes);
 				if ($extension === 'png') { imagealphablending($decoded, FALSE); imagesavealpha($decoded, TRUE); }
@@ -193,6 +193,19 @@ class Lesson_image_store
 			});
 		}
 		catch (Throwable $error) { return $this->failure(); }
+	}
+
+	private function decode_pixels($bytes)
+	{
+		// Some exported PNGs have a malformed optional ICC color profile while
+		// their pixels are intact. GD can decode those pixels; re-encoding below
+		// removes the profile. Keep all other decoder errors fatal.
+		set_error_handler(function ($severity, $message, $file, $line) {
+			if ($severity === E_WARNING && strpos($message, 'imagecreatefromstring(): gd-png: libpng warning: iCCP:') === 0) { return TRUE; }
+			throw new ErrorException($message, 0, $severity, $file, $line);
+		}, E_WARNING | E_NOTICE);
+		try { return imagecreatefromstring($bytes); }
+		finally { restore_error_handler(); }
 	}
 
 	private function store_encoded($bytes, $extension, $mime, $width, $height)

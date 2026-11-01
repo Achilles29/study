@@ -58,9 +58,9 @@ function synthetic_png($width, $height)
 	try { imagepng($image); return ob_get_contents(); }
 	finally { ob_end_clean(); }
 }
-function synthetic_jpeg()
+function synthetic_jpeg($width = 12, $height = 9)
 {
-	$image = imagecreatetruecolor(12, 9);
+	$image = imagecreatetruecolor($width, $height);
 	$color = imagecolorallocate($image, 220, 128, 50);
 	imagefill($image, 0, 0, $color);
 	ob_start();
@@ -141,7 +141,7 @@ try
 	}
 	$context->config->root = $storage;
 	$store = new Lesson_image_store();
-	$has_image_support = extension_loaded('gd') && extension_loaded('fileinfo');
+	$has_image_support = extension_loaded('gd');
 	if ( ! $has_image_support)
 	{
 		expect_image($store->upload_available() === FALSE && $store->from_local_file($source, 'fixture.png')['status'] === 'unavailable', 'Missing image dependencies must fail closed.');
@@ -149,7 +149,29 @@ try
 	}
 	else
 	{
-		expect_image($store->upload_available(), 'GD/fileinfo with safe private root should enable upload.');
+		expect_image($store->upload_available(), 'GD with safe private root should enable upload, with or without optional fileinfo.');
+		foreach (array(array(1, 1), array(1, 24), array(24, 1), array(8, 8)) as $size)
+		{
+			foreach (array('png', 'jpg') as $extension)
+			{
+				$created_files[] = $source;
+				file_put_contents($source, $extension === 'png' ? synthetic_png($size[0], $size[1]) : synthetic_jpeg($size[0], $size[1]));
+				$result = $store->from_local_file($source, 'soal1.'.$extension);
+				expect_image($result['status'] === 'ok', 'Small PNG/JPEG rejected: '.implode('x', $size));
+				$created_files[] = $storage.DIRECTORY_SEPARATOR.$result['image']['storage_key'];
+				expect_image($result['image']['width'] === $size[0] && $result['image']['height'] === $size[1], 'Small image dimensions changed.');
+				expect_image(is_string($store->read($result['image'])), 'Small image cannot be read after import.');
+			}
+		}
+		// An invalid ancillary color profile must not reject otherwise decodable pixels.
+		$tiny = synthetic_png(4, 4);
+		$profile = "Profile\0\0".gzcompress('tiny invalid color profile');
+		$chunk = pack('N', strlen($profile)).'iCCP'.$profile.hex2bin(hash('crc32b', 'iCCP'.$profile));
+		file_put_contents($source, substr($tiny, 0, 33).$chunk.substr($tiny, 33));
+		$result = $store->from_local_file($source, 'soal2.png');
+		expect_image($result['status'] === 'ok', 'Readable tiny PNG rejected because of ancillary iCCP warning.');
+		$created_files[] = $storage.DIRECTORY_SEPARATOR.$result['image']['storage_key'];
+		expect_image(strpos($store->read($result['image']), 'iCCP') === FALSE, 'Invalid color metadata was not removed.');
 		$trailing = "<?php echo 'UNTRUSTED_TRAILER'; ?>";
 		foreach (array('png', 'jpg', 'jpeg') as $extension)
 		{

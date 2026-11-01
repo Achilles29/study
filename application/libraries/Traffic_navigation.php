@@ -11,7 +11,7 @@ class Traffic_navigation
   if(strlen($path)>255||!preg_match('#\A/(?:[a-zA-Z0-9/_-]*)\z#',$path)||strpos($path,'//')!==FALSE){return NULL;}
   if(in_array($path,array('/','/kursus','/beranda','/privasi','/belajar/arena','/belajar/arena/riwayat','/belajar/battle','/belajar/battle/umum','/keluarga/anak','/latihan/mandiri','/latihan/ujian','/latihan/kursus'),TRUE)){return $path;}
   if(preg_match('#\A/(?:kursus/[a-z0-9][a-z0-9-]{0,179}|materi/[a-z0-9][a-z0-9-]{0,179}|belajar/arena/(?:game|pilih)/[a-z0-9][a-z0-9_-]{0,179})\z#',$path)){return $path;}
-  if(preg_match('#\A/latihan-soal(?:/kelas-[1-6](?:/(?:matematika|bahasa-indonesia|bahasa-inggris|ipas|pendidikan-pancasila|pjok|seni-budaya))?)?\z#',$path)){return $path;}
+  if(preg_match('#\A/latihan-soal(?:/(?:umum|kelas-(?:[1-9]|1[0-2])(?:/[a-z0-9-]+)?))?\z#',$path)){return $path;}
   return NULL;
  }
  public function fallback($view)

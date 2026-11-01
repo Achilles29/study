@@ -1,0 +1,3 @@
+<?php if($error): ?><div class="container mt-4"><p class="alert alert-warning" role="alert"><?php echo html_escape($error); ?></p></div><?php endif; ?>
+<?php $this->load->view('guest_practice/card'); ?>
+<div class="container pb-5"><a href="<?php echo site_url(''); ?>">← Kembali ke beranda</a><p class="small text-secondary mt-3">Kami menyimpan penanda IP yang di-hash untuk membatasi tiga sesi percobaan, bukan IP mentah pada data sesi ini. Isi latihan tersedia selama 24 jam, kemudian dibersihkan berkala; penanda kuota tetap disimpan. <a href="<?php echo site_url('privasi'); ?>">Kebijakan privasi</a>.</p></div>

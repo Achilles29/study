@@ -35,5 +35,6 @@
 	<?php endif; ?>
 	<p class="small text-secondary">Selesai: <?php echo html_escape(study_format_datetime($run['finished_at'])); ?> · Versi konten <?php echo (int) $run['content_version']; ?>. Riwayat ini tidak berubah saat kamu bermain lagi.</p><a class="btn btn-primary" href="<?php echo study_arena_game_url($run['game_type']); ?>">Pilih set berikutnya</a> <a class="btn btn-outline-primary" href="<?php echo site_url('belajar/arena'); ?>">Permainan lain</a>
 	<?php endif; ?></div>
+<?php $this->load->view('arena/english_related'); ?>
 </section>
 <script src="<?php echo base_url('assets/js/arena.js'); ?>" defer></script>

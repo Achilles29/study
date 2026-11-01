@@ -11,7 +11,7 @@ class Seo extends CI_Controller
 	public function robots()
 	{
 		$this->read_only();
-		$this->output->set_content_type('text/plain', 'utf-8')->set_output("User-agent: *\nDisallow: /application/\nDisallow: /system/\nDisallow: /docs/\nDisallow: /scripts/\nDisallow: /kelola\nDisallow: /keluarga/\nDisallow: /akun/\n\nSitemap: ".site_url('sitemap.xml')."\n");
+		$this->output->set_content_type('text/plain', 'utf-8')->set_output("User-agent: *\nDisallow: /application/\nDisallow: /system/\nDisallow: /docs/\nDisallow: /scripts/\nDisallow: /kelola\nDisallow: /keluarga/\nDisallow: /akun/\nDisallow: /coba-latihan\n\nSitemap: ".site_url('sitemap.xml')."\n");
 	}
 
 	public function sitemap()
@@ -19,7 +19,7 @@ class Seo extends CI_Controller
 		$this->read_only();
 		$result = $this->db->select('slug')->where('status', 'published')->order_by('id')->limit(10000)->get('st_courses');
 		if ($result === FALSE) { show_error('Peta situs belum tersedia.', 503); return; }
-		$urls = array(site_url('/'), site_url('kursus'));
+		$urls = array(site_url('/'), site_url('kursus'),site_url('latihan-soal/umum'));
 		foreach ($result->result_array() as $course) { $urls[] = site_url('kursus/'.$course['slug']); }
 		$lesson_result = $this->db->select('l.slug')->from('st_lessons l')->join('st_course_sections s', 's.id = l.section_id')->join('st_courses c', 'c.id = s.course_id')->where('l.status', 'published')->where('c.status', 'published')->where('c.is_free', 1)->order_by('l.id')->limit(10000)->get();
 		if ($lesson_result === FALSE) { show_error('Peta situs belum tersedia.', 503); return; }

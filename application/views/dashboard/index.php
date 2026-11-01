@@ -12,7 +12,8 @@ $resume_unavailable = $current_user['account_kind'] !== 'parent' && isset($resum
 			<p class="text-secondary mb-3">Ayo pilih satu langkah kecil untuk hari ini.</p>
 			<a class="btn btn-sun" href="<?php echo site_url('belajar/arena'); ?>"><i class="bi bi-controller me-2" aria-hidden="true"></i>Jelajahi Arena Belajar</a>
 		</div>
-		<img class="learning-hero-art pijar-dashboard-art" src="<?php echo base_url('assets/images/branding/pijar-dashboard.webp'); ?>" width="712" height="720" alt="" aria-hidden="true">
+		<?php $this->load->helper('branding'); $brand_friends=array_values(study_brand_characters());$companion=$brand_friends[((int)date('z')+(int)$current_user['id'])%count($brand_friends)]; ?>
+		<div class="brand-dashboard-companion"><img src="<?php echo study_brand_image($companion['pose']); ?>" width="800" height="800" alt="<?php echo html_escape($companion['name']); ?>, sahabat belajarmu"><p><strong><?php echo html_escape($companion['name']); ?> menemanimu hari ini</strong><?php echo html_escape($companion['quote']); ?></p></div>
 	</div>
 	<nav class="dashboard-shortcuts mb-4" aria-label="Pilihan kegiatan">
 		<a class="dashboard-shortcut shortcut-teal" href="<?php echo site_url('belajar/kelas-inggris'); ?>"><i class="bi bi-translate" aria-hidden="true"></i><span><strong>English Hack</strong><small>Kelas Inggris · materi, audio & latihan</small></span><i class="bi bi-arrow-right" aria-hidden="true"></i></a>
